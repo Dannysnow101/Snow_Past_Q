@@ -1,0 +1,1565 @@
+2000 UTME CHEMISTRY
+1. A mixture of iodine and sulphur crystals can be separated by treatment with:
+
+A. Water to filter off sulphur
+B. Carbon (IV) sulphide to filter off iodine
+C. Ethanoic acid to filter off sulphur
+D. Methanol to filter off iodine
+2. Sieving is a technique used to separate mixtures containing solid particles of:
+
+A. Small sizes
+B. Large sizes
+C. Different sizes
+D. The same size
+3. Which of the compounds is composed of Al, Si, O and H?
+
+A. Epsom salt
+B. Limestone
+C. Clay
+D. Urea
+4. 50cm³ of carbon (II) oxide was exploded with 150cm³ of air containing 20% oxygen by volume. Which of the reactants was in excess?
+
+A. Carbon (II) oxide
+B. Carbon (IV) oxide
+C. Oxygen
+D. Nitrogen
+5. How many moles of HCl will be required to react with potassium heptaoxodichromate (VI) to produce 3 moles of chlorine?
+
+A. 14
+B. 12
+C. 11
+D. 10
+6. The ratio of the initial to the final pressure of a given mass of gas is 1:1.5. Calculate the final volume of the gas if the initial volume was 300cm³ at the same temperature:
+
+A. 120 cm³
+B. 200 cm³
+C. 450 cm³
+D. 750 cm³
+7. The partial pressure of oxygen in a sample of air is 452 mmHg and the total pressure is 780 mmHg. What is the mole fraction of oxygen?
+
+A. 0.203
+B. 0.579
+C. 2.030
+D. 5.790
+8. The fundamental difference between the three states of matter is the:
+
+A. Shape of their particles
+B. Number of particles in each state
+C. Shape of the container they occupy
+D. Degree of movement of their particles
+9. Which of the following statements is correct about the periodic table?
+
+A. Elements in the same period have the same number of valence electrons
+B. The valence electrons of the elements in the same period increase progressively across the period
+C. Elements in the same group have the same number of electron shells
+D. The non-metallic properties of the elements tend to decrease across each period
+10. The electron configuration of ₂₂X²⁺ ion is:
+
+A. 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d²
+B. 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹
+C. 1s² 2s² 2p⁶ 3s² 3p⁶
+D. 1s² 2s² 2p⁶ 3s² 3p⁶ 4p²
+11. Which of the following types of bonding does not involve the formation of a new substance?
+
+A. Metallic
+B. Covalent
+C. Co-ordinate
+D. Electrovalent
+12. The knowledge of half-life can be used to:
+
+A. Create an element
+B. Detect an element
+C. Split an element
+D. Irradiate an element
+13. The shapes of CO₂, H₂O and CH₄ respectively are:
+
+A. Bent, linear and tetrahedral
+B. Bent, tetrahedral and linear
+C. Linear, bent and tetrahedral
+D. Tetrahedral, linear and bent
+14. The distance between the nuclei of chlorine atoms in a chlorine molecule is 0.914 nm. The atomic radius of chlorine atom is:
+
+A. 0.097 nm
+B. 0.914 nm
+C. 2.388 nm
+D. 2.388 nm
+15. The noble gas, argon, is used for:
+
+A. Electric arc welding
+B. Welding brass
+C. Underwater welding
+D. Steel welding
+16. A side effect of soft water is that:
+
+A. It gives offensive taste
+B. Excess calcium is precipitated
+C. It attacks lead contained in pipes
+D. It encourages the growth of bacteria
+17. Water molecules can be ligands especially when they are bonded to:
+
+A. Alkaline earth metals
+B. Alkali metals
+C. Transition metals
+D. Group VII elements
+18. The air pollutant unknown in nature is:
+
+A. NO
+B. CO
+C. HCHO
+D. DDT
+19. 10dm³ of distilled water used to wash 2.0g of a precipitate of AgCl. If the solubility product of AgCl is 2.0 × 10⁻¹⁰ mol² dm⁻⁶, what quantity of silver was lost in the process?
+
+A. 2.029 × 10⁻³ mol dm⁻³
+B. 1.414 × 10⁻³ mol dm⁻³
+C. 2.029 × 10⁻⁵ mol dm⁻³
+D. 1.414 × 10⁻⁵ mol dm⁻³
+20. Hydration of ions in solution is associated with:
+
+A. Absorption of heat
+B. Reduction of heat
+C. Conduction of heat
+D. Liberation of heat
+21. From a solubility curve of solute X, find the amount of X deposited when 500cm³ of solution is cooled from 60°C to 20°C:
+
+A. 0.745 mole
+B. 0.950 mole
+C. 2.375 moles
+D. 4.750 moles
+22. In the reaction HCl(aq) + H₂O(l) ⇌ H₃O⁺(aq) + Cl⁻(aq), Cl⁻(aq) is the:
+
+A. Conjugate acid
+B. Acid
+C. Conjugate base
+D. Base
+23. In which order are the following salts sensitive to light?
+
+A. AgI > AgCl > AgBr
+B. AgCl > AgI > AgBr
+C. AgBr > AgCl > AgI
+D. AgCl > AgBr > AgI
+24. The pOH of a solution of 0.25 mol dm⁻³ of hydrochloric acid is:
+
+A. 12.40
+B. 13.40
+C. 14.40
+D. 14.60
+25. In the equation MnO₄⁻(aq) + 8H⁺(aq) + Y → Mn²⁺(aq) + 4H₂O(l), Y represents:
+
+A. 2e⁻
+B. 3e⁻
+C. 5e⁻
+D. 7e⁻
+26. In the reaction ½Zn²⁺(aq) + e⁻ → ½Zn(s), calculate the quantity of electricity required to discharge zinc: (F = 96,500 C mol⁻¹)
+
+A. 0.965 × 10⁴ C
+B. 4.820 × 10⁴ C
+C. 9.650 × 10⁴ C
+D. 48.200 × 10⁴ C
+27. Given that M is the mass of substance deposited in electrolysis and Q the quantity of electricity consumed, then Faraday's law can be written as:
+
+A. M = Z/Q
+B. M = Q/Z
+C. M = Z/2Q
+D. M = QZ
+28. 0.46g of ethanol when burned raised the temperature of 50g of water by 14.3K. Calculate the heat of combustion of ethanol: (C = 12, O = 16, H = 1; Specific heat capacity of water = 4.2 Jg⁻¹K⁻¹)
+
+A. +3000 kJ mol⁻¹
+B. +300 kJ mol⁻¹
+C. −300 kJ mol⁻¹
+D. −3000 kJ mol⁻¹
+29. Powdered marble reacts with hydrochloric acid solution faster than the granular form because the powdered form has:
+
+A. More molecules
+B. More atoms
+C. Large surface area
+D. Relatively large mass
+30. The graph that describes a zero order reaction is:
+
+A. Rate increasing then decreasing with concentration
+B. Rate constant with concentration
+C. Rate increasing linearly with concentration
+D. Rate increasing then leveling off with concentration
+31. In the reaction N₂(g) + O₂(g) ⇌ 2NO(g), an increase in pressure at constant temperature will:
+
+A. Increase the quantity of N₂
+B. Increase the yield of NO
+C. Decrease the yield of NO
+D. Decrease the quantity of O₂
+32. For a reaction in equilibrium, the species involved in the equilibrium constant expression are:
+
+A. Gaseous and solid species
+B. Liquid and solid species
+C. Solid and dissolved species
+D. Gaseous and dissolved species
+33. A phenomenon where an element exists in different forms in the same physical state is known as:
+
+A. Isomerism
+B. Amorphism
+C. Allotropy
+D. Isotropy
+34. The substance often used for vulcanization of rubber is:
+
+A. Chlorine
+B. Hydrogen peroxide
+C. Sulphur
+D. Tetraoxosulphate (VI) acid
+35. A gas that is not associated with global warming is:
+
+A. CO₂
+B. SO₃
+C. CH₄
+D. H₂
+36. The refreshing and characteristic taste of soda water and other soft drinks is as a result of the presence in them of:
+
+A. Carbon (IV) oxide
+B. Carbon (II) oxide
+C. Soda
+D. Glucose
+37. A form of carbon used for absorbing poisonous gases and purification of noble gases is:
+
+A. Wood charcoal
+B. Animal charcoal
+C. Carbon fibres
+D. Carbon black
+38. Synthetic gas is a mixture of:
+
+A. CH₄ and H₂O
+B. CH₄ and H₂
+C. CO₂ and H₂
+D. CO and H₂
+39. Potassium vapour burns with a:
+
+A. Blue flame
+B. Brick-red flame
+C. Violet flame
+D. Golden-yellow flame
+40. A common characteristic of copper and silver in their usage as coinage metals is that they:
+
+A. Have high metallic lustre
+B. Are not easily oxidized
+C. Are easily oxidized
+D. Are not easily reduced
+41. Haematite is an ore of:
+
+A. Zinc
+B. Lead
+C. Iron
+D. Copper
+42. The least easily oxidized of the metals below is:
+
+A. Ca
+B. Na
+C. Zn
+D. Al
+43. The repeating unit in natural rubber is:
+
+A. Alkynes
+B. Isoprene
+C. n-propane
+D. Neoprene
+44. Unsaturated organic compounds are identified by decolourization of:
+
+A. Silver bromide and potassium tetraoxomanganate (VII) solution
+B. Bromine water and acidified potassium tetraoxomanganate (VII) solution
+C. Silver bromine solution and bromine water
+D. Bromine water and alkaline potassium tetraoxomanganate (VII) solution
+45. The conditions necessary for the extraction of a water molecule from two molecules of ethanol are:
+
+A. Less acid and a lower temperature
+B. Excess acid and a lower temperature
+C. Excess acid and a higher temperature
+D. Less acid and a higher temperature
+46. The chlorinated alkane often used industrially to remove grease is:
+
+A. Tetrachloromethane
+B. Chloromethane
+C. Trichloromethane
+D. Dichloromethane
+47. The reaction of carbide with water gives:
+
+A. Ethyne
+B. Ethane
+C. Ethene
+D. Ethanal
+48. The compound CH₃CH₂COOCH₂CH₃ is an:
+
+A. Ether
+B. Ester
+C. Alkanal
+D. Alkanol
+49. Alkanones are generally obtained by the oxidation of:
+
+A. Primary alkanols
+B. Secondary alkanols
+C. Tertiary alkanols
+D. Alkanoic acid
+50. Sucrose is made up of:
+
+A. Glucose and glucose
+B. Glucose and fructose
+C. Fructose and fructose
+D. Galactose and glucose
+2000 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	B	11	A	21	C	31	A	41	C
+2	C	12	B	22	C	32	D	42	D
+3	C	13	C	23	A	33	C	43	B
+4	D	14	A	24	B	34	C	44	B
+5	A	15	A	25	C	35	D	45	C
+6	B	16	C	26	C	36	A	46	A
+7	B	17	C	27	D	37	A	47	A
+8	D	18	D	28	D	38	D	48	B
+9	B	19	D	29	C	39	C	49	B
+10	C	20	D	30	B	40	B	50	B
+2001 UTME CHEMISTRY
+1. 25cm³ of a gas X contains Z molecules at 15°C and 75 mmHg. How many molecules will 25cm³ of another gas Y contain at the same temperature and pressure?
+
+A. 2Y
+B. 2Z
+C. Y
+D. Z
+2. What mass of water is produced when 8.0g of hydrogen reacts with excess oxygen?
+
+A. 72.0g
+B. 36.0g
+C. 16.0g
+D. 8.0g
+3. From a heating/cooling graph, how long does it take all the solid to melt?
+
+A. 6.0 mins
+B. 3.0 mins
+C. 2.5 mins
+D. 1.0 min
+4. If the gas is cooled, at what temperature will it start to condense?
+
+A. 175°C
+B. 250°C
+C. 125°C
+D. 150°C
+5. Four elements W, X, Y and Z have atomic numbers 2, 6, 16 and 20 respectively. Which of these elements is a metal?
+
+A. X
+B. Z
+C. W
+D. Y
+6. A diagram represents the formation of:
+
+A. A metallic bond
+B. A covalent bond
+C. An electrovalent bond
+D. A coordinate covalent bond
+7. An element X with relative atomic mass 16.2 contains two isotopes ¹⁶₈X with relative abundance of 90% and ᵐ₈X with relative abundance of 10%. The value of m is:
+
+A. 14
+B. 12
+C. 18
+D. 16
+8. Cancerous growths are cured by exposure to:
+
+A. X-rays
+B. Beta-rays
+C. Alpha-rays
+D. Gamma-rays
+9. Which of the following statements is correct about the average kinetic energy of the molecules of a gas?
+
+A. It increases with increase in pressure
+B. It increases with increase in temperature
+C. It increases with increase in volume
+D. It increases at constant pressure
+10. Millikan's contribution to the development of atomic theory is the determination of:
+
+A. Positive rays
+B. Cathode rays
+C. Charge to mass ratio
+D. Charge on electron
+11. A particle that contains 9 protons, 10 neutrons and 10 electrons is:
+
+A. Positive ion
+B. Neutral atom of a metal
+C. Neutral atom of a non-metal
+D. Negative ion
+12. An oxide XO₂ has a vapour density of 32. What is the atomic mass of X?
+
+A. 20
+B. 32
+C. 14
+D. 12
+13. The chemical used for coagulation in water purification is:
+
+A. Copper tetraoxosulphate (VI)
+B. Sodium tetraoxosulphate (VI)
+C. Aluminium tetraoxosulphate (VI)
+D. Calcium tetraoxosulphate (VI)
+14. Environmental pollution is worsened by the release from automobile exhausts of:
+
+A. Heavy metals
+B. Water vapour
+C. Smoke
+D. Steam
+15. Phosphorus is stored under water to prevent it from:
+
+A. Smelling
+B. Dehydrating
+C. Catching fire
+D. Becoming inert
+16. Pure solvents are obtained by:
+
+A. Evaporation
+B. Extraction
+C. Condensation
+D. Distillation
+17. From a solubility curve, at what temperature are the solubilities of L and K the same?
+
+A. 75°C
+B. 100°C
+C. 90°C
+D. 82°C
+18. If 1 dm³ of a saturated solution of L at 60°C is cooled to 25°C, what amount in moles will separate?
+
+A. 0.25
+B. 0.50
+C. 0.75
+D. 1.00
+19. Deliquescent substances are used for:
+
+A. Drying
+B. Melting
+C. Wetting
+D. Cooling
+20. What is the decrease in volume of air when pyrogallol is shaken with 30.00cm³ of air?
+
+A. 0.63 cm³
+B. 0.06 cm³
+C. 15.00 cm³
+D. 6.30 cm³
+21. The pollution from petroleum spillage in rivers and lakes can best be dispersed by:
+
+A. Passing of ships through the area
+B. Pouring detergents
+C. Pouring organic solvents
+D. Evaporation
+22. In the reaction 3Cu(s) + 8HNO₃(aq) → 3Cu(NO₃)₂(aq) + 4H₂O(l) + 2NO(g), copper is:
+
+A. A base
+B. An oxidizing agent
+C. A reducing agent
+D. An electron acceptor
+23. In the reaction NH₃(g) + HCl(g) → NH₄Cl(s), the entropy change in the system is:
+
+A. Zero
+B. Indeterminate
+C. Positive
+D. Negative
+24. What current in amperes will deposit 2.7g of aluminium in 2 hours? (Al = 27, F = 96,500 C mol⁻¹)
+
+A. 32
+B. 16
+C. 8
+D. 4
+25. In the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is increased by:
+
+A. Increasing the pressure of the system
+B. Increasing the temperature of the system
+C. Increasing the surface area of the vessel
+D. The addition of a catalyst to the system
+26. As the concentration of an electrolyte reduces, the conductivity:
+
+A. Decreases
+B. Increases
+C. Reduces to zero
+D. Is unaffected
+27. C(s) + 2S(g) → CS₂, ΔH = 89 kJ mol⁻¹. The chemical equation above implies that:
+
+A. 89 kJ of energy is absorbed
+B. Each of carbon and sulphur has 89 kJ of energy
+C. Both carbon and sulphur contribute 89 kJ of energy
+D. 89 kJ of energy is released
+28. Which of the following best explains the increase in the rate of a chemical reaction as the temperature rises?
+
+A. A lower proportion of the molecules has the necessary minimum energy to react
+B. The bonds in the reacting molecules are more readily broken
+C. The collision frequency of the molecules increases
+D. The molecular collisions become more violent
+29. In which of the following reactions has the oxidation number of nitrogen increased?
+
+A. 2NO(g) + Br₂(l) → 2NOBr(l)
+B. FeSO₄(aq) + NO(g) → Fe(NO)SO₄(s)
+C. 2NO(g) + Cl₂(g) → 2NOCl(l)
+D. 2NO(g) + O₂(g) → 2NO₂(g)
+30. In the reaction P(g) + Q(g) ⇌ 3R(s) + S(g), which of the following will increase the yield of R?
+
+A. Removing some S
+B. Using a larger closed vessel
+C. Adding a positive catalyst
+D. Increasing the temperature
+31. Ethanoic acid is:
+
+A. Tribasic
+B. Unionizeable
+C. Dibasic
+D. Monobasic
+32. A metal M displaces zinc from zinc chloride solution. This shows that:
+
+A. M is more electronegative than zinc
+B. Zinc is above hydrogen in the series
+C. Electrons flow from zinc to M
+D. M is more electropositive than zinc
+33. In which of the following reactions does reduction take place?
+
+A. 2O²⁻ → O₂ + 4e⁻
+B. Fe²⁺ − e⁻ → Fe³⁺
+C. 2H⁺ + 2e⁻ → H₂
+D. Cr − 2e⁻ → Cr²⁺
+34. When ΔH is negative, a reaction is said to be:
+
+A. Endothermic
+B. Exothermic
+C. Reversible
+D. Ionic
+35. What is the type of hybridization involved in ethyne?
+
+A. sp
+B. sp³
+C. sp²d
+D. sp²
+36. Protein in acid solution undergoes:
+
+A. Polymorphism
+B. Hydrolysis
+C. Fermentation
+D. Substitution
+37. Fermentation is the:
+
+A. Breaking down of carbohydrate to glucose
+B. Breaking down of sugar to carbohydrate
+C. Conversion of sugar to alcohol in the presence of yeast
+D. Conversion of alcohol to sugar in the presence of yeast
+38. Catalytic hydrogenation of benzene produces:
+
+A. Cyclohexene
+B. Oil
+C. Margarine
+D. Cyclohexane
+39. A characteristic reaction of the compounds with the general formula CₙH₂ₙ is:
+
+A. Substitution
+B. Esterification
+C. Decarboxylation
+D. Polymerization
+40. When chlorine is passed into water and the resulting solution exposed to sunlight, the products formed are:
+
+A. Chlorine gas and hydrogen
+B. Hydrochloric acid and oxygen
+C. Chlorine gas and oxochlorate (I) acid
+D. Oxygen and oxochlorate (I) acid
+41. The pair of organic compounds that are isomers is:
+
+A. But-1-ene and but-2-ene
+B. Ethanol and propanone
+C. Trichloromethane and tetrachloromethane
+D. Benzene and methylbenzene
+42. In the reaction C₁₂H₂₂O₁₁(s) + H₂SO₄(aq) → 12C(s) + 11H₂O(l) + H₂SO₄(aq), tetraoxosulphate (VI) acid functions as:
+
+A. A reducing agent
+B. A catalyst
+C. A dehydrating agent
+D. An oxidizing agent
+43. During the vulcanization of rubber, sulphur is added to:
+
+A. Lengthen the chain of rubber
+B. Break down rubber polymer
+C. Act as a catalyst
+D. Bind rubber molecules together
+44. When sodium reacts with water, the resulting solution is:
+
+A. Alkaline
+B. Acidic
+C. Neutral
+D. Weakly acidic
+45. The general formula for the alkanals is:
+
+A. RCOOR¹
+B. R₁CO
+C. RCHO
+D. ROH
+46. Which of the following metals burns with a brick red flame?
+
+A. Ca
+B. Na
+C. Mg
+D. Pb
+47. The gas that can best be collected by downward displacement of air is:
+
+A. Chlorine
+B. Sulphur (IV) oxide
+C. Carbon (IV) oxide
+D. Ammonia
+48. A trihydric alkanol is:
+
+A. Phenol
+B. Glycol
+C. Glycerol
+D. Ethanol
+49. The main impurity in iron ore during the extraction of iron is:
+
+A. Calcium trioxosilicate
+B. Silicon (IV) oxide
+C. Sulphur (II) oxide
+D. Carbon (IV) oxide
+50. A burning candle produces water and:
+
+A. Carbon (IV) oxide
+B. Carbon (II) oxide
+C. Oxygen
+D. Hydrogen
+2001 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	D	11	D	21	B	31	D	41	A
+2	A	12	D	22	C	32	D	42	C
+3	B	13	C	23	D	33	C	43	D
+4	D	14	A	24	D	34	B	44	A
+5	B	15	C	25	A	35	A	45	C
+6	C	16	D	26	A	36	B	46	A
+7	C	17	C	27	A	37	C	47	D
+8	D	18	A	28	C	38	D	48	C
+9	B	19	A	29	D	39	A	49	B
+10	D	20	D	30	A	40	B	50	A
+2002 UTME CHEMISTRY
+1. The formula CH₂O for ethanoic acid is regarded as its:
+
+A. Empirical formula
+B. Molecular formula
+C. Structural formula
+D. General formula
+2. Which of the following gases contains the least number of atoms at s.t.p?
+
+A. 7 moles of argon
+B. 4 moles of chlorine
+C. 3 moles of ozone
+D. 1 mole of butane
+3. The chromatographic separation of ink is based on the ability of the components to:
+
+A. Dissolve in each other in the column
+B. Move at different speeds in the column
+C. React with the solvent
+D. React with each other
+4. A compound contains 31.91% potassium, 28.93% chlorine and the rest oxygen. What is the chemical formula?
+
+A. KClO
+B. KClO₂
+C. KClO₃
+D. KClO₄
+5. A little quantity of trichloromethane (b.pt. 60°C) was added to a large quantity of ethanol (b.pt. 78°C). The most probable boiling point of the resultant mixture is from:
+
+A. 60°C – 78°C
+B. 69°C – 70°C
+C. 70°C – 74°C
+D. 82°C – 84°C
+6. The gas that gives brown colouration in the brown ring test is:
+
+A. CO
+B. NO
+C. CO₂
+D. NO₂
+7. Which of the following gives a precipitate when treated with NaOH solution?
+
+A. NH₄Cl
+B. Na₂CO₃
+C. AlCl₃
+D. CH₃COONa
+8. The reaction of an alkene with hydrogen in the presence of a catalyst is:
+
+A. A nucleophilic reaction
+B. An addition reaction
+C. A substitution reaction
+D. An oxidative reaction
+9. A rock sample was added to cold dilute HNO₃. The gas evolved was passed into acidified K₂Cr₂O₇ and the solution turned green. The rock sample contains:
+
+A. SO₄²⁻
+B. SO₃²⁻
+C. NO₃⁻
+D. Cl⁻
+10. The intermediate product formed when ethanol is progressively oxidized to ethanoic acid is:
+
+A. Methanal
+B. Propanal
+C. Ethanal
+D. Butanal
+11. The compound CH₃CH₂CH(OH)CH₃ is a:
+
+A. Primary alkanol
+B. Secondary alkanol
+C. Tertiary alkanol
+D. Glycol
+12. A red precipitate of copper (I) carbide is formed when ammoniacal solution of copper (I) chloride is introduced into:
+
+A. CH₃–C≡C–CH₃
+B. CH₃–CH₂–C≡CH
+C. CH₂=CH–CH₂CH₃
+D. CH₃CH₂CH₂CH₃
+13. The most important use of hydrogen is in the:
+
+A. Manufacture of methyl alcohol
+B. Manufacture of ethyl alcohol
+C. Hydrogenation of oils
+D. Manufacture of ammonia
+14. Which of the following polymers is suitable for packaging and electrical insulation?
+
+A. Polyethene
+B. Polystyrene
+C. Polyamide
+D. Polycarbonate
+15. The boiling of fat and aqueous caustic soda is referred to as:
+
+A. Acidification
+B. Hydrolysis
+C. Saponification
+D. Esterification
+16. Ordinary glass is manufactured from silica, CaCO₃ and:
+
+A. NaHCO₃
+B. K₂SO₄
+C. K₂CO₃
+D. Na₂CO₃
+17. The major product of the dehydration of a tertiary alkanol is:
+
+A. Option A
+B. Option B
+C. Option C
+D. Option D
+18. The number of isomers formed by C₆H₁₄ is:
+
+A. 2
+B. 3
+C. 4
+D. 5
+19. Which of these pairs are synthetic and natural macromolecules respectively?
+
+A. Nylon and polyethylene, creatine and haemoglobin
+B. Nylon and creatine, polyethylene and haemoglobin
+C. Polyethylene and creatine, nylon and haemoglobin
+D. Haemoglobin and nylon, creatine and polyethylene
+20. An example of an element that can catenate is:
+
+A. Nitrogen
+B. Chlorine
+C. Carbon
+D. Bromine
+21. Ethanol can easily be produced by:
+
+A. Distillation of starch solution
+B. Catalytic oxidation of methane
+C. Destructive distillation of wood
+D. Fermentation of starch
+22. Hydrogen is readily released when dilute hydrochloric acid reacts with:
+
+A. Ag
+B. Au
+C. Cu
+D. Na
+23. Which of the following statements is true of a proton?
+
+A. The mass of a proton is 1.0008g
+B. The mass of a proton is negligible
+C. The mass of proton is 1840 times the mass of an electron
+D. The total mass of the protons in a particular nucleus is always half the nuclear mass
+24. ¹⁴₆C → X + β. X in the equation above represents:
+
+A. ¹⁴₇N
+B. ¹³₆C
+C. ¹²₆C
+D. ¹²₅B
+25. A gas X diffuses twice as fast as gas Y. If the relative molecular mass of X is 28, calculate the relative molecular mass of Y:
+
+A. 14
+B. 56
+C. 112
+D. 120
+26. Which of the following chlorides would exhibit the least ionic character?
+
+A. LiCl
+B. MgCl₂
+C. CaCl₂
+D. AlCl₃
+27. A fixed mass of gas has a volume of 92 cm³ at 3°C. What will be its volume at 18°C if the pressure remains constant?
+
+A. 552.0 cm³
+B. 97.0 cm³
+C. 87.3 cm³
+D. 15.3 cm³
+28. The processes which return carbon (IV) oxide to the atmosphere include:
+
+A. Photosynthesis, respiration and transpiration
+B. Respiration, decay and combustion
+C. Photosynthesis, decay and respiration
+D. Ozone depletion, combustion and decay
+29. The postulate of Dalton's atomic theory which still holds is that:
+
+A. All elements are made of small indivisible particles
+B. Particles of different elements combine in a simple whole number ratio
+C. Atoms can neither be created nor destroyed
+D. The particles of the same element are exactly alike
+30. If 0.75 mole of cyclopropane and 0.66 mole of oxygen are mixed with a total pressure of 0.7 atmosphere, what is the partial pressure of oxygen?
+
+A. 0.22 atmosphere
+B. 0.33 atmosphere
+C. 0.44 atmosphere
+D. 0.55 atmosphere
+31. When H₂S is passed into a solution of iron (III) chloride, the solution turns:
+
+A. Brown
+B. Pale green
+C. Colourless
+D. Pale red
+32. Which of the following equations shows that a reaction is in equilibrium?
+
+A. ΔG = ΔH − TΔS
+B. ΔG < 0
+C. ΔG = 0
+D. ΔG > 0
+33. In the reaction Cu₂S(s) + O₂(g) → 2Cu(s) + SO₂(g), the change in oxidation number of copper is:
+
+A. 0 to +2
+B. 0 to +1
+C. +1 to 0
+D. +2 to 0
+34. From a diagram, the curve that represents the production of oxygen gas from the decomposition of KClO₃ in the presence of MnO₂ catalyst is:
+
+A. P
+B. Q
+C. R
+D. S
+35. In the reaction E + F ⇌ G + H, the backward reaction is favoured if the concentration of:
+
+A. E is reduced
+B. G is reduced
+C. F is increased
+D. E is increased
+36. The products of the electrolysis of dilute sodium hydroxide using platinum electrodes are:
+
+A. Sodium metal and oxygen gas
+B. Hydrogen and oxygen gases
+C. Water and hydrogen gas
+D. Water and sodium metal
+37. PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). A decrease in pressure will:
+
+A. Increase the yield of PCl₃
+B. Increase the yield of PCl₅
+C. Accelerate the reaction
+D. Decelerate the reaction
+38. The Arrhenius equation expresses the relationship between the speed of a reaction and its:
+
+A. Catalyst
+B. Activation energy
+C. Molecular collisions
+D. Heat of reaction
+39. What amount of mercury would be liberated if the same quantity of electricity that liberated 0.65g of zinc is supplied? (Zn = 65, Hg = 201)
+
+A. 8.04g
+B. 4.02g
+C. 2.01g
+D. 1.00g
+40. When dissolved in water, NaOH flakes show:
+
+A. A rapid reaction
+B. A slow reaction
+C. An exothermic change
+D. An endothermic change
+41. Steam changes the colour of anhydrous cobalt (II) chloride from:
+
+A. Blue to white
+B. White to green
+C. Blue to pink
+D. White to red
+42. Which of the following solutions containing only hydroxyl ions will liberate hydrogen gas when reacted with magnesium metal?
+
+A. 1.0 × 10⁻¹² mol dm⁻³
+B. 1.0 × 10⁻⁶ mol dm⁻³
+C. 1.0 × 10⁻⁴ mol dm⁻³
+D. 1.0 × 10⁻² mol dm⁻³
+43. The solubility of a salt of molar mass 101g at 20°C is 0.34 mol dm⁻³. If 3.40g of the salt is dissolved completely in 250 cm³ of water, the resulting solution is:
+
+A. Saturated
+B. Unsaturated
+C. Supersaturated
+D. A suspension
+44. 25 cm³ of a 0.2 mol dm⁻³ solution of Na₂CO₃ requires 20 cm³ of a solution of HCl for neutralization. The concentration of the HCl solution is:
+
+A. 0.2 mol dm⁻³
+B. 0.4 mol dm⁻³
+C. 0.5 mol dm⁻³
+D. 0.6 mol dm⁻³
+45. When a salt loses its water of crystallization to the atmosphere on exposure, the process is said to be:
+
+A. Effervescence
+B. Efflorescence
+C. Fluorescence
+D. Deliquescence
+46. Three drops of 1.0 mol dm⁻³ solution of NaOH are added to 20 cm³ of a solution of pH 8.4. The pH of the resulting solution will be:
+
+A. Less than 8.4
+B. Greater than 8.4
+C. Unaltered
+D. Close to that of pure water
+47. Tetraoxosulphate (VI) acid burns the skin by:
+
+A. Dehydration
+B. Hydrolysis
+C. Hydration
+D. Heating
+48. The substance least considered as a source of environmental pollution is:
+
+A. Uranium
+B. Lead compounds
+C. Organophosphorous compounds
+D. Silicate minerals
+49. The property which makes alcohol soluble in water is the:
+
+A. Ionic character
+B. Boiling point
+C. Covalent nature
+D. Hydrogen bonding
+50. The furring of kettles is caused by the presence in water of:
+
+A. Calcium hydrogentrioxocarbonate (IV)
+B. Calcium trioxocarbonate (IV)
+C. Calcium tetraoxosulphate (VI)
+D. Calcium hydroxide
+2002 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	A	11	B	21	D	31	B	41	C
+2	A	12	B	22	D	32	C	42	D
+3	B	13	D	23	C	33	C	43	A
+4	C	14	A	24	A	34	C	44	C
+5	A	15	C	25	C	35	B	45	B
+6	B	16	D	26	D	36	B	46	B
+7	C	17	B	27	B	37	A	47	A
+8	B	18	D	28	B	38	B	48	D
+9	B	19	C	29	B	39	C	49	D
+10	C	20	C	30	B	40	C	50	A
+2003 UTME CHEMISTRY
+1. What volume of oxygen is produced from the decomposition of 2 moles of KClO₃ at s.t.p? (Molar volume = 22.4 dm³)
+
+A. 22.4 dm³
+B. 33.6 dm³
+C. 44.8 dm³
+D. 67.2 dm³
+2. Which of the following is a physical change?
+
+A. Burning kerosene
+B. Freezing ice-cream
+C. Exposing white phosphorus to air
+D. Dissolving calcium in water
+3. What is the percentage by mass of oxygen in Al₂(SO₄)₃·2H₂O? (Al = 27, S = 32, H = 1, O = 16)
+
+A. 14.29%
+B. 25.39%
+C. 50.79%
+D. 59.25%
+4. The filter in a cigarette reduces the nicotine content by:
+
+A. Burning
+B. Adsorption
+C. Evaporation
+D. Absorption
+5. 3Cu + pHNO₃ → 3Cu(NO₃)₂ + 4H₂O + xNO. The values of p and x respectively are:
+
+A. 1 and 3
+B. 2 and 3
+C. 6 and 2
+D. 8 and 2
+6. Neutral atoms of neon with atomic number 10 have the same number of electrons as:
+
+A. O²⁺
+B. Ca²⁺
+C. K⁺
+D. Mg⁺
+7. The noble gases owe their inactivity to:
+
+A. Octet configuration
+B. Cyclic shape
+C. Hexagonal shape
+D. Obtuse configuration
+8. According to the kinetic theory, an increase in temperature causes the kinetic energy of particles to:
+
+A. Decrease
+B. Increase
+C. Remain constant
+D. Be zero
+9. From electron configurations given, which pair is likely to be paramagnetic?
+
+A. I and II
+B. I and III
+C. II and III
+D. I and IV
+10. A gas exerts pressure on its container because:
+
+A. Some of its molecules are moving faster than others
+B. Of the collision of the molecules with each other
+C. Of the mass of the molecules of gas
+D. The molecules of a gas collide with walls of the container
+11. When cathode rays are deflected onto the electrode of an electrometer, the instrument becomes:
+
+A. Negatively charged
+B. Positively charged
+C. Neutral
+D. Bipolar
+12. The weakest attractive forces between two molecules is:
+
+A. Ionic
+B. Covalent
+C. Coordinate covalent
+D. Van der Waals
+13. A consequence of global warming is:
+
+A. Air pollution
+B. Water pollution
+C. Increased humidity
+D. Flooding
+14. Which of the following ions is acidic?
+
+A. K⁺
+B. NO₃⁻
+C. S²⁻
+D. H₃O⁺
+15. The structural component that makes detergent dissolve more quickly in water than soap is:
+
+A. –SO₃⁻Na⁺
+B. –COO⁻Na⁺
+C. –SO₄⁻Na⁺
+D. –COO⁻K⁺
+16. A liquid that will dissolve fat is:
+
+A. Hydrochloric acid
+B. Calcium hydroxide
+C. Kerosene
+D. Water
+17. What mass of K₂CrO₄ is required to prepare 250 cm³ of 0.2 mol dm⁻³ solution? (K₂CrO₄ = 194.2 g mol⁻¹)
+
+A. 0.97g
+B. 9.70g
+C. 19.42g
+D. 97.10g
+18. Farmlands affected by crude-oil spillage can be decontaminated by:
+
+A. Adding acidic solution
+B. Using aerobic bacteria
+C. Pouring water on the affected area
+D. Burning off the oil from the area
+19. When 10g of sodium hydroxide is dissolved in 100cm³ of water, the solution formed is approximately: (Na = 23, H = 1, O = 16)
+
+A. 0.01 mol dm⁻³
+B. 0.10 mol dm⁻³
+C. 0.25 mol dm⁻³
+D. 0.50 mol dm⁻³
+20. A change in temperature of a saturated solution disturbs the equilibrium between the:
+
+A. Dissolved solute and the solvent
+B. Solvent and the undissolved solute
+C. Dissolved solute and the undissolved solute
+D. Dissolved solute and the solution
+21. If an equilibrium reaction has ΔH > 0, the reaction will proceed favourably in the forward direction at:
+
+A. High temperature
+B. Any temperature
+C. Low temperature
+D. Minimum temperature
+22. From a diagram, which curve represents the production of CO₂ as dilute HCl is added to CaCO₃?
+
+A. L
+B. M
+C. N
+D. P
+23. The commonest feature of reaction at the anode is that:
+
+A. Electrons are consumed
+B. Oxidation is involved
+C. Ions are reduced
+D. Electrode dissolves
+24. Which of the following will change when a catalyst is added to a chemical reaction?
+
+A. The activation energy
+B. The potential energy of the reactants
+C. The heat of reaction
+D. The potential energy of the products
+25. If Y is an oxidizing agent that reacts with a reducing agent Z, which is correct?
+
+A. Y increases in oxidation number
+B. Y becomes reduced
+C. Z loses protons
+D. Z gains protons
+26. When at equilibrium, which reaction will shift to the right if pressure is increased?
+
+A. 2SO₃(g) ⇌ 2SO₂(g) + O₂(g)
+B. 2SO₂(g) ⇌ 2CO(g) + O₂(g)
+C. 2H₂(g) + O₂(g) ⇌ 2H₂O(g)
+D. 2NO(g) ⇌ N₂(g) + O₂(g)
+27. In the electrolysis of concentrated sodium chloride using inert electrodes, the ions discharged at cathode and anode respectively are:
+
+A. Na⁺ and Cl⁻
+B. Na⁺ and OH⁻
+C. H⁺ and OH⁻
+D. H⁺ and Cl⁻
+28. CO(g) + H₂O(g) → CO₂(g) + H₂(g). Calculate the standard heat change if enthalpies of formation of CO₂, H₂O and CO are −394, −242 and −110 kJ mol⁻¹ respectively:
+
+A. −262 kJ mol⁻¹
+B. −42 kJ mol⁻¹
+C. +42 kJ mol⁻¹
+D. +262 kJ mol⁻¹
+29. When sugar is dissolved in tea, the reaction is accompanied by:
+
+A. Positive entropy change
+B. Negative entropy change
+C. No entropy change
+D. A minimum entropy change
+30. Which of the following is an electrolyte?
+
+A. Alcohol
+B. Sodium acetate solution
+C. Solid potassium hydroxide
+D. Mercury
+31. Chlorine gas is prepared in the laboratory by:
+
+A. Adding concentrated HCl to solid MnO₂
+B. Adding concentrated H₂SO₄ to solid NaCl
+C. Dropping concentrated HCl onto KMnO₄ crystals
+D. Oxidizing concentrated HCl using K₂Cr₂O₇ crystals
+32. Metals of the transition series have special properties because they have partially filled:
+
+A. s orbitals
+B. p orbitals
+C. d orbitals
+D. f orbitals
+33. Hydrogen can be displaced from a hot alkaline solution by:
+
+A. Fe
+B. Cu
+C. Ca
+D. Sn
+34. Which statement is true of sulphur (IV) oxide?
+
+A. It forms tetraoxosulphate (VI) acid with water
+B. It is an odourless gas
+C. It is an acid anhydride
+D. It forms white precipitate with acidified barium chloride
+35. The salt that will form a precipitate soluble in excess ammonia solution is:
+
+A. Ca(NO₃)₂
+B. Cu(NO₃)₂
+C. Mg(NO₃)₂
+D. Al(NO₃)₃
+36. The metal that liberates hydrogen from cold water in bubbles only is:
+
+A. Na
+B. K
+C. Ca
+D. Al
+37. Chlorine gas turns a damp starch-iodine paper:
+
+A. Pink
+B. Colourless
+C. Red
+D. Dark blue
+38. The modern process of manufacturing steel from iron is by:
+
+A. Treatment with acids
+B. Oxidation
+C. Blast reduction
+D. Treatment with alkalis
+39. From a diagram, Y is:
+
+A. NO
+B. NO₂
+C. N₂O₅
+D. N₂O₄
+40. Ethene reacts with hydrogen bromide to give:
+
+A. CH₂Br₂
+B. CH₃CH₂Br
+C. C₂H₂Br₂
+D. CHBr₃
+41. Carbohydrates are compounds containing carbon, hydrogen and oxygen in the ratio:
+
+A. 3:1:1
+B. 2:1:1
+C. 1:2:1
+D. 1:1:1
+42. How many isomers does pentane have?
+
+A. 6
+B. 5
+C. 4
+D. 3
+43. The leachate of a certain plant ash is used in local soap making because it contains:
+
+A. Sodium chloride and potassium hydroxide
+B. Sodium hydroxide
+C. Potassium hydroxide
+D. Soluble carbonates and hydrogen carbonates
+44. The formula for ethyl butanoate is:
+
+A. C₃H₇COOC₂H₅
+B. C₂H₅COOC₃H₇
+C. C₄H₉COOC₂H₅
+D. C₂H₅COOC₄H₉
+45. The type of reaction that is peculiar to benzene is:
+
+A. Addition
+B. Hydrolysis
+C. Polymerization
+D. Substitution
+46. Ethanol reacts with excess acidified K₂Cr₂O₇ to give:
+
+A. Ethanedioic acid
+B. Ethanol
+C. Ethyl ethanoate
+D. Ethanoic acid
+47. A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen. If the molar mass is 180, find the molecular formula: (H = 1, C = 12, O = 16)
+
+A. CH₂O
+B. C₃H₆O₃
+C. C₆H₁₂O₆
+D. C₆H₆O₃
+48. The process by which atoms are rearranged into different molecular structures in petroleum refining is:
+
+A. Catalytic cracking
+B. Hydrocracking
+C. Polymerization
+D. Reforming
+49. Which of the following is found in cotton?
+
+A. Starch
+B. Cellulose
+C. Fat
+D. Oil
+50. The principal constituent of natural gas is:
+
+A. Methane
+B. Ethane
+C. Propane
+D. Butane
+2003 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	B	11	A	21	A	31	C	41	C
+2	B	12	D	22	B	32	C	42	D
+3	C	13	D	23	B	33	C	43	D
+4	B	14	D	24	A	34	C	44	A
+5	D	15	A	25	B	35	B	45	D
+6	C	16	C	26	C	36	C	46	D
+7	A	17	B	27	D	37	D	47	C
+8	B	18	B	28	B	38	B	48	D
+9	C	19	C	29	A	39	B	49	B
+10	D	20	C	30	B	40	B	50	A
+2004 UTME CHEMISTRY
+1. In the electrolysis of brine, the anode is:
+
+A. Zinc
+B. Platinum
+C. Carbon
+D. Copper
+2. N₂O₄(g) ⇌ 2NO₂(g). In this endothermic reaction, more product formation will be favoured by:
+
+A. A decrease in pressure
+B. A decrease in volume
+C. An increase in pressure
+D. A constant volume
+3. The oxidation state of chlorine in HClO₄ is:
+
+A. −1
+B. −5
+C. +7
+D. +1
+4. Which of the following hydrogen halides has the highest entropy value?
+
+A. HBr
+B. HF
+C. HI
+D. HCl
+5. The mass of silver deposited when a current of 10A is passed through a solution of silver salt for 4830s is: (Ag = 108, F = 96,500 C mol⁻¹)
+
+A. 54.0g
+B. 27.0g
+C. 13.5g
+D. 108.0g
+6. Which of the following acts as both a reducing and an oxidizing agent?
+
+A. H₂S
+B. CO₂
+C. H₂
+D. SO₂
+7. Which of the following shows little or no net reaction when the volume is decreased?
+
+A. 2O₃(g) ⇌ 3O₂(g)
+B. H₂(g) + I₂(g) ⇌ 2HI(g)
+C. 2NO₂(g) ⇌ N₂O₄(g)
+D. PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)
+8. 2CO + O₂ → 2CO₂. Given that ΔH[CO] is −110.4 kJ mol⁻¹ and ΔH[CO₂] is −393 kJ mol⁻¹, the energy change is:
+
+A. −282.6 kJ
+B. +503.7 kJ
+C. −503.7 kJ
+D. +282.6 kJ
+9. ZnO + CO → Zn + CO₂. In this reaction, zinc has been:
+
+A. Displaced
+B. Oxidized
+C. Reduced
+D. Decomposed
+10. What volume of gas is evolved at s.t.p. if 2g of CaCO₃ is added to HCl? (Ca = 40, C = 12, O = 16, Molar volume = 22.4 dm³)
+
+A. 224 cm³
+B. 112 cm³
+C. 2240 cm³
+D. 448 cm³
+11. A chemical reaction is always associated with:
+
+A. A change in the nature of the reactants
+B. The formation of new substances
+C. A change in the volume of the reactants
+D. An increase in the composition of one substance
+12. When a solid substance disappears completely as a gas on heating, it has undergone:
+
+A. Sublimation
+B. Crystallization
+C. Distillation
+D. Evaporation
+13. If a solution contains 4.9g of H₂SO₄, calculate the amount of CuO that will react with it: (Cu = 64, O = 16, S = 32, H = 1)
+
+A. 40.0g
+B. 80.0g
+C. 0.8g
+D. 4.0g
+14. Vulcanization involves the removal of:
+
+A. The single bond
+B. A double bond
+C. A polymer
+D. A monomer
+15. The alkyl group can be represented by the general formula:
+
+A. CₙH₂ₙ
+B. CₙH₂ₙ₋₂
+C. CₙH₂ₙ₊₁
+D. CₙH₂ₙ₊₂
+16. C₂H₅OH(aq) + Conc. H₂SO₄ at 180°C → Y. Y represents:
+
+A. C₂H₅COOH
+B. CH₄
+C. CH₃OCH₃
+D. C₂H₄
+17. In the production of soap, concentrated sodium chloride is added to:
+
+A. Saponify the soap
+B. Emulsify the soap
+C. Decrease the solubility of the soap
+D. Increase the solubility of the soap
+18. Oxyacetylene flame is used for iron-welding because it:
+
+A. Evolves a lot of heat when burnt
+B. Dissociates to produce CO₂ and oxygen
+C. Makes the iron metal solidify very quickly
+D. Combines with oxygen to give a pop sound
+19. Which reagent can confirm the presence of a triple bond?
+
+A. Bromine gas
+B. Bromine water
+C. Acidified KMnO₄
+D. Copper (I) chloride
+20. The IUPAC nomenclature of a given compound is:
+
+A. 3,4-dimethylhexane
+B. 2,3-dimethylhexane
+C. 2-ethylhexane
+D. 2-ethylpentane
+21. An isomer of C₅H₁₂ is:
+
+A. 2-ethyl butane
+B. Butane
+C. 2-methyl butane
+D. 2-methyl propane
+22. The reverse reaction of Alkanol + Alkanoic acid → Ester + Water is known as:
+
+A. Saponification
+B. Hydrolysis
+C. Fermentation
+D. Hydration
+23. CH₃COOH(g) → CH₄(g) + CO₂(g). This reaction is:
+
+A. Acidification
+B. Esterification
+C. Decarboxylation
+D. Carboxylation
+24. A characteristic of the alkane family is:
+
+A. Substitution reaction
+B. Neutralization reaction
+C. Addition reaction
+D. Elimination reaction
+25. Pollution of underground water by metal ions is very likely in soil that has high:
+
+A. Alkalinity
+B. Nitrate content
+C. Acidity
+D. Chloride content
+26. The solubility in mol dm⁻³ of 20g of CuSO₄ dissolved in 100g of water at 18°C is: (Cu = 64, S = 32, O = 16)
+
+A. 0.25
+B. 0.13
+C. 2.00
+D. 1.25
+27. Which of these compounds is a normal salt?
+
+A. Na₂CO₃
+B. NaHCO₃
+C. NaHSO₄
+D. NaHS
+28. A carcinogenic substance is:
+
+A. Nitrogen (II) oxide
+B. Carbon (II) oxide
+C. Asbestos dust
+D. Sawdust
+29. What volume of 0.5 mol dm⁻³ H₂SO₄ will exactly neutralize 20 cm³ of 0.1 mol dm⁻³ NaOH solution?
+
+A. 5.0 cm³
+B. 6.8 cm³
+C. 8.3 cm³
+D. 2.0 cm³
+30. Calcium tetraoxosulphate (VI) dissolves in water only sparingly to form a:
+
+A. Colloid
+B. Solution
+C. Suspension
+D. Precipitate
+31. Hardness of water is caused by the presence of the ions of:
+
+A. Calcium and magnesium
+B. Calcium and sodium
+C. Magnesium and silver
+D. Sodium and potassium
+32. It is difficult to achieve an orderly arrangement of the molecules of a gas because they:
+
+A. Can collide with one another in the container
+B. Are too small in size
+C. Have little force of attraction between them
+D. Have no definite shape
+33. The shape of the s-orbital is:
+
+A. Elliptical
+B. Spiral
+C. Circular
+D. Spherical
+34. Which of the following mixtures of gases is likely to burn in flame?
+
+A. Helium and neon
+B. Neon and nitrogen
+C. Neon and hydrogen
+D. Nitrogen and helium
+35. The property of chlorine which causes HCl to be more ionic than the chlorine molecule is its:
+
+A. Electronegativity
+B. Electropositivity
+C. Electron affinity
+D. Electrovalency
+36. In an experiment, X is a mixture of nitrogen, carbon (IV) oxide and:
+
+A. Oxygen
+B. Inert gas
+C. Water
+D. Impurities
+37. A given volume of methane diffuses in 20s. How long will the same volume of SO₃ take to diffuse? (C = 12, H = 1, S = 32, O = 16)
+
+A. 40s
+B. 60s
+C. 20s
+D. 5s
+38. Chlorine consisting of two isotopes of mass numbers 35 and 37 in the ratio 3:1 has an atomic mass of 35.5. Calculate the relative abundance of the isotope of mass number 37:
+
+A. 60
+B. 20
+C. 75
+D. 25
+39. An electron can be added to a halogen atom to form a halide ion with:
+
+A. 8 valence electrons
+B. 7 valence electrons
+C. 2 valence electrons
+D. 3 valence electrons
+40. ²²⁶₈₈Ra → ˣ₈₆Rn + alpha-particle. The value of x is:
+
+A. 226
+B. 220
+C. 227
+D. 222
+41. According to Charles' law, the volume of a gas becomes zero at:
+
+A. −100°C
+B. −273°C
+C. −373°C
+D. 0°C
+42. When steam is passed over red-hot carbon, the substances produced are:
+
+A. Hydrogen and carbon (II) oxide
+B. Hydrogen and carbon (IV) oxide
+C. Hydrogen and trioxocarbonate (IV) acid
+D. Hydrogen, oxygen and carbon (IV) oxide
+43. Aluminium hydroxide is used in the dyeing industry as a:
+
+A. Dye
+B. Dispersant
+C. Salt
+D. Mordant
+44. Transition metals possess variable oxidation states because they have:
+
+A. Electrons in the s orbitals
+B. Electrons in the d orbitals
+C. Partially filled p orbitals
+D. A variable number of electrons in the p orbitals
+45. The allotrope of carbon used in the decolourization of sugar is:
+
+A. Soot
+B. Lampblack
+C. Graphite
+D. Charcoal
+46. Carbon is tetravalent because:
+
+A. The 2s and 2p atomic orbitals hybridized
+B. All the atomic orbitals of carbon hybridize
+C. The electrons in all the orbitals of carbon are equivalent
+D. The electrons in both the 2s and 2p orbitals are equivalent
+47. Sodium metal is always kept under oil because it:
+
+A. Is reduced by atmospheric nitrogen
+B. Readily reacts with water
+C. Reacts with oxygen and carbon (IV) oxide
+D. Reacts vigorously on exposure to air
+48. Alloys are best prepared by:
+
+A. Cooling a molten mixture of the metals
+B. Reducing a mixture of their metallic oxides
+C. Arc-welding
+D. Electroplating
+49. Sulphur (IV) oxide bleaches by:
+
+A. Hydration
+B. Reduction
+C. Absorption
+D. Oxidation
+50. Which of the following gases can be collected by the method of downward delivery?
+
+A. Oxygen
+B. Hydrogen
+C. Chlorine
+D. Ammonia
+2004 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	C	11	B	21	C	31	A	41	B
+2	A	12	A	22	B	32	C	42	A
+3	C	13	D	23	C	33	D	43	D
+4	C	14	B	24	A	34	C	44	B
+5	A	15	C	25	C	35	A	45	D
+6	D	16	D	26	D	36	A	46	A
+7	B	17	C	27	A	37	A	47	D
+8	C	18	A	28	C	38	D	48	A
+9	C	19	D	29	D	39	A	49	B
+10	D	20	B	30	B	40	D	50	C

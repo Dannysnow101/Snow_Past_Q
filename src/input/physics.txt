@@ -1,0 +1,1675 @@
+2000 UTME PHYSICS
+1. A catapult used to hold a stone of mass 500g is extended by 20cm with an applied force F. If the stone leaves with a velocity of 40 ms⁻¹, the value of F is:
+
+A. 4.0 × 10⁴ N
+B. 4.0 × 10³ N
+C. 2.0 × 10³ N
+D. 4.0 × 10² N
+2. A hand bag containing some load weighing 162N is carried by two students each holding the handle of the bag next to him. If each handle is pulled at 60° to the vertical, find the force on each student's arm:
+
+A. 324 N
+B. 162 N
+C. 121 N
+D. 81 N
+3. Which combination of the following is true of sliding friction?
+
+I. The frictional force is independent of the area of the surfaces in contact
+
+II. The frictional force depends on the nature of the surfaces in contact
+
+III. The frictional force depends on the speed of sliding
+
+IV. The frictional force is directly proportional to the normal reaction
+
+A. I, II and IV
+
+B. I, II and III
+
+C. I, III and IV
+
+D. II, III and IV
+
+4. When a ship sails from salt water into fresh water, the fraction of its volume above the water surface will:
+
+A. Remain the same
+B. Increase
+C. Decrease
+D. Increase then decrease
+5. A simple pendulum has a period of 17.0s. When the length is shortened by 1.5m, its period is 8.5s. Calculate the original length of the pendulum:
+
+A. 1.5m
+B. 2.0m
+C. 3.0m
+D. 6.0m
+6. At a fixed point below a liquid surface, the pressure downward is P₁ and the pressure upward is P₂. It can be deduced that:
+
+A. P₁ = P₂
+B. P₁ > P₂
+C. P₁ < P₂
+D. P₁ ≥ P₂
+7. Which combination of the following is true of a body moving with constant speed in a circular track?
+
+I. Its velocity is constant
+
+II. No work is done on the body
+
+III. It has constant acceleration away from the center
+
+IV. The centripetal force is directed towards the center
+
+A. I and III
+
+B. I and IV
+
+C. II and III
+
+D. II and IV
+
+8. The velocity v of a particle in a time t is given by the equation v = 10 + 2t². Find the instantaneous acceleration after 5 seconds:
+
+A. 10 ms⁻²
+B. 15 ms⁻²
+C. 20 ms⁻²
+D. 60 ms⁻²
+9. If the force and the velocity on a system are each reduced simultaneously by half, the power of the system is:
+
+A. Doubled
+B. Constant
+C. Reduced to a quarter
+D. Reduced by half
+10. The velocity ratio of a machine is 5 and its efficiency is 75%. What effort would be needed to lift a load of 150N with the machine?
+
+A. 50 N
+B. 40 N
+C. 30 N
+D. 20 N
+11. A rope is being used to pull a mass of 10kg vertically upward. Determine the tension in the rope if, starting from rest, the mass acquires a velocity of 4ms⁻¹ in 8s:
+
+A. 105 N
+B. 95 N
+C. 50 N
+D. 5 N
+12. A stream is flowing at 0.75ms⁻¹ and a boat heading perpendicular for the stream landed at the opposite bank at an angle 30°. Calculate the velocity of the boat:
+
+A. 0.65 ms⁻¹
+B. 0.86 ms⁻¹
+C. 1.00 ms⁻¹
+D. 1.50 ms⁻¹
+13. Which of the following conditions are necessary to produce interference fringes?
+
+I. Coherence
+
+II. Same frequency
+
+III. Same wavelength
+
+IV. Same intensity
+
+A. I, II and III
+
+B. I, II and IV
+
+C. I, III and IV
+
+D. II and III
+
+14. An engineer intends to deviate a light ray from its path 120° through reflection from a plane mirror. Calculate the angle of incidence:
+
+A. 20°
+B. 30°
+C. 40°
+D. 60°
+15. From the readings of a wet and dry bulb hygrometer for three consecutive days, it can be concluded that the relative humidity for the three days:
+
+A. Increased steadily
+B. Remained unchanged
+C. Was least on day 1
+D. Decreased steadily
+16. Total internal reflection occurs when light moves from:
+
+A. Air to water
+B. Water to glass
+C. A dense medium to a less dense medium
+D. A less dense medium to a dense medium
+17. One end of a long wire is fixed while a vibrator is attached to the other end. When the vibrator is energized, the types of waves generated in the wire are:
+
+A. Stationary and transverse
+B. Progressive
+C. Stationary and longitudinal
+D. Progressive and longitudinal
+18. A sonometer wire is vibrating at frequency f₀. If the tension in the wire is doubled while the length and the mass per unit length are kept constant, the new frequency of vibration is:
+
+A. f₀/√2
+B. 2f₀
+C. f₀√2
+D. f₀/2
+19. A boy observes a piece of stone at the bottom of a river 6.0m deep. If he looks from the surface of the river, what is the apparent distance of the stone from him?
+
+A. 4.5 m
+B. 5.0 m
+C. 5.5 m
+D. 8.0 m
+20. A metal of mass 0.5kg is heated to 100°C and then transferred to a well-lagged calorimeter of heat capacity 80J K⁻¹ containing water of heat capacity 420J K⁻¹ at 15°C. If the final steady temperature of the mixture is 25°C, find the specific heat capacity of the metal:
+
+A. 92 J kg⁻¹ K⁻¹
+B. 133 J kg⁻¹ K⁻¹
+C. 286 J kg⁻¹ K⁻¹
+D. 887 J kg⁻¹ K⁻¹
+21. A maximum and minimum thermometer is divided into three portions P, Q and R. Which of the following is true about the respective contents of P, Q and R?
+
+A. Alcohol, mercury and alcohol
+B. Air, alcohol and mercury
+C. Mercury, alcohol and mercury
+D. Air, mercury and alcohol
+22. The main reason for making the cover of a vacuum flask airtight is to prevent heat loss by:
+
+A. Conduction
+B. Evaporation
+C. Radiation
+D. Convection
+23. A travelling wave moving from left to right has an amplitude of 0.15m, a frequency of 550Hz and a wavelength of 0.01m. The equation describing the wave is:
+
+A. y = 0.15 sin 200π(x – 5.5t)
+B. y = 0.15 sin π(0.01x – 5.5t)
+C. y = 0.15 sin 5.5π(x – 200t)
+D. y = 0.15 sin π(550x – 0.01t)
+24. A transverse wave is applied to a string whose mass per unit length is 3 × 10⁻² kgm⁻¹. If the string is under a tension of 12N, the speed of propagation of the wave is:
+
+A. 40 ms⁻¹
+B. 30 ms⁻¹
+C. 20 ms⁻¹
+D. 5 ms⁻¹
+25. A quantity of water at 0°C is heated to about 30°C. At each degree rise in temperature, its density will:
+
+A. Rise steadily
+B. Rise then fall
+C. Fall steadily
+D. Fall then rise
+26. A thin wire with heavy weights attached to both ends is hung over a block of ice resting on two supports. If the wire cuts through the ice block while the block remains solid behind the wire, the process is called:
+
+A. Fusion
+B. Sublimation
+C. Condensation
+D. Regelation
+27. A cell of internal resistance 0.01 ohms can be measured accurately using the:
+
+A. Ohm-meter
+B. Potentiometer
+C. Electroscope
+D. Metre bridge
+28. An electron of charge 1.6 × 10⁻¹⁹C and mass 9.1 × 10⁻³¹kg is accelerated between two metal plates with a velocity of 4 × 10⁷ ms⁻¹. The potential difference between the plates is:
+
+A. 4.55 × 10¹ V
+B. 9.10 × 10¹ V
+C. 4.55 × 10² V
+D. 4.55 × 10³ V
+29. In a diagram where a beam of white light travels from a rare to a dense medium, what colours of light do the rays a, b, c respectively represent?
+
+A. Blue, yellow and red
+B. Green, red and blue
+C. Red, green and blue
+D. Yellow, blue and red
+30. Two capacitors P and Q of capacitances 5μF and 10μF are connected in a circuit. Find the charges stored in P and Q respectively:
+
+A. 200 μC and 100 μC
+B. 100 μC and 200 μC
+C. 4 μC and 2 μC
+D. 2 μC and 4 μC
+31. What optical instrument can best be constructed with converging lenses of focal lengths 500cm and 5cm?
+
+A. Compound microscope
+B. Terrestrial telescope
+C. Astronomical telescope
+D. Galileo's telescope
+32. If a charged ion goes through combined electric and magnetic fields, the resultant emergent velocity of the ion is:
+
+A. E/B
+B. EB
+C. B/E
+D. E – B
+33. The values of V¹ and V² in a voltage divider diagram are respectively:
+
+A. 1V and 1/3 V
+B. 1/3 V and 1V
+C. 1/3 V and 2/3 V
+D. 1V and 2/3 V
+34. A projector lantern is used to give the image of a slide on a screen. If the image is 24 times as large as the slide and the screen is 72.0m from the projecting lens, what is the position of the slide from the lens?
+
+A. 4.0m
+B. 3.5m
+C. 3.0m
+D. 0.3m
+35. A radio is operated by eight cells each of e.m.f. 2.0V connected in series. If two of the cells are wrongly connected, the net e.m.f. of the radio is:
+
+A. 16V
+B. 12V
+C. 10V
+D. 8V
+36. A 2H inductor has negligible resistance and is connected to a 50/π Hz a.c. supply. The reactance of the inductor is:
+
+A. 200 Ohms
+B. 50 Ohms
+C. 100 Ohms
+D. 25 Ohms
+37. If the fraction of the atoms of a radioactive material left after 120 years is 1/64, what is the half-life of the material?
+
+A. 2 years
+B. 10 years
+C. 20 years
+D. 24 years
+38. A certain radioactive source emits radiations that were found to be deflected by both magnetic and electric fields. The radiations are:
+
+A. X-rays
+B. Beta rays
+C. Gamma rays
+D. Ultra-violet rays
+39. In a pure semiconductor, the number of electrons in the conduction band is:
+
+A. Equal to the number of holes in the valence band
+B. Greater than the number of holes in the valence band
+C. Less than the number of holes in the valence band
+D. Twice the number of holes in the valence band
+40. A cell of internal resistance 1 ohm supplies current to an external resistor of 3 ohms. The efficiency of the cell is:
+
+A. 75%
+B. 50%
+C. 33%
+D. 25%
+41. Light energy 5eV falls on a metal of work function 3eV and electrons are liberated. The stopping potential is:
+
+A. 15.0V
+B. 8.0V
+C. 2.0V
+D. 1.7V
+42. In the thermonuclear reaction, the total initial mass is 5.02 × 10⁻²⁷kg. The energy released in the process is:
+
+A. 9.0 × 10⁻¹⁰ J
+B. 9.0 × 10⁻¹¹ J
+C. 9.0 × 10⁻¹² J
+D. 9.0 × 10⁻¹³ J
+43. If Δx is the uncertainty in the measurement of the position of a particle along the x-axis and ΔPₓ is the uncertainty in the measurement of the linear momentum along the x-axis, then the uncertainty principle relation is given as:
+
+A. Δx ΔPₓ > h
+B. Δx ΔPₓ = 0
+C. Δx ΔPₓ < h
+D. Δx ΔPₓ = ∞
+44. ²³₁₁Na + Proton → ᵖqX + alpha particle. What are the values of p and q respectively?
+
+A. 10 and 20
+B. 12 and 24
+C. 20 and 10
+D. 24 and 12
+45. A semiconductor diode is used in rectifying alternating current into direct current mainly because it:
+
+A. Allows current to flow in either direction
+B. Is non-linear
+C. Offers a high input resistance
+D. Allows current to flow only in one direction
+46. In semiconductors, the carriers of current at room temperature are:
+
+A. Electrons only
+B. Electrons and holes
+C. Holes only
+D. Electrons and ions
+47. What is the speed of a particle of mass 10⁻²⁷kg whose wavelength is 10⁻⁸m? (h = 6.63 × 10⁻³⁴ Js)
+
+A. 6.63 ms⁻¹
+B. 66.30 ms⁻¹
+C. 663.00 ms⁻¹
+D. 6630.00 ms⁻¹
+48. In a series R-L-C circuit at resonance, the voltages across the resistor and the inductor are 30V and 40V respectively. What is the voltage across the capacitor?
+
+A. 30 V
+B. 40 V
+C. 50 V
+D. 70 V
+49. Gamma rays are produced when:
+
+A. High velocity electrons are abruptly stopped in metals
+B. Energy changes occur within the nucleus of atoms
+C. Energy changes occur within the electronic structure of atoms
+D. Electrons are deflected in very strong magnetic fields
+50. In the Rutherford scattering experiment, a beam of alpha particles was fired at a thin gold film with some of the particles being considerably deflected. This shows that:
+
+A. A gold nucleus contains protons, neutrons and electrons uniformly distributed in a tiny volume
+B. The gold nucleus is positively charged and is concentrated in a tiny volume
+C. The gold nucleus emitted alpha particles
+D. The gold nucleus is concentrated in a tiny volume and contains alpha particles
+2000 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	C	11	A	21	D	31	C	41	C
+2	B	12	D	22	B	32	A	42	A
+3	A	13	A	23	A	33	C	43	A
+4	B	14	B	24	C	34	C	44	D
+5	B	15	D	25	D	35	D	45	D
+6	A	16	C	26	D	36	C	46	B
+7	D	17	A	27	B	37	C	47	B
+8	C	18	C	28	D	38	B	48	B
+9	C	19	A	29	C	39	A	49	B
+10	B	20	B	30	B	40	A	50	B
+2001 UTME PHYSICS
+1. From a diagram showing pendulums P, Q, R, S, T, U, which of the simple pendulums will resonate with P when set into oscillation?
+
+A. T
+B. U
+C. R and T
+D. Q and R
+2. The height at which the atmosphere ceases to exist is about 80km. If the atmospheric pressure on the ground level is 760 mmHg, the pressure at a height of 20km above the ground level is:
+
+A. 380 mmHg
+B. 570 mmHg
+C. 190 mmHg
+D. 480 mmHg
+3. A stone of mass 1kg is dropped from a height of 10m above the ground and falls freely under gravity. Its kinetic energy 5m above the ground is then equal to:
+
+A. Its kinetic energy on the ground
+B. Twice its initial potential energy
+C. Its initial potential energy
+D. Half its initial potential energy
+4. In a block-and-tackle pulley system, an effort of 80N is used to lift a load of 240N. The efficiency of the machine is:
+
+A. 60%
+B. 50%
+C. 40%
+D. 33%
+5. If a spherical metal bob of radius 3cm is fully immersed in a cylinder containing water and the water level rises by 1cm, what is the radius of the cylinder?
+
+A. 12cm
+B. 1cm
+C. 3cm
+D. 6cm
+6. The resultant of two forces acting on an object is maximum if the angle between them is:
+
+A. 45°
+B. 0°
+C. 90°
+D. 180°
+7. On which combination of the following does the weight of an object vary on the earth's surface?
+
+I. The earth is not spherical but elliptical in shape
+
+II. Variation in latitude and longitude
+
+III. Rotation of the earth on its axis
+
+IV. Variation in the density of the earth
+
+A. I, II, III and IV
+
+B. II, III and IV only
+
+C. I, II and III only
+
+D. I and II only
+
+8. The efficiency of a machine is always less than 100% because the:
+
+A. Work output is always greater than the work input
+B. Load lifted is always greater than the effort applied
+C. Effort applied is always greater than the load lifted
+D. Velocity ratio is always greater than the mechanical advantage
+9. Which of the following consists entirely of vector quantities?
+
+A. Velocity, magnetic flux and reaction
+B. Tension, magnetic flux and mass
+C. Displacement, impulse and power
+D. Work, pressure and moment
+10. Ice cubes are added to a glass of warm water. The glass and water are cooled by:
+
+A. Conduction only
+B. Convection only
+C. Conduction and convection
+D. Convection and radiation
+11. A ray of light strikes a plane mirror at an angle of incidence of 35°. If the mirror is rotated through 10°, through what angle is the reflected ray rotated?
+
+A. 70°
+B. 45°
+C. 25°
+D. 20°
+12. Find the frequencies of the first three harmonics of a piano string of length 1.5m, if the velocity of the waves on the string is 120 ms⁻¹:
+
+A. 80Hz, 80Hz, 120Hz
+B. 80Hz, 160Hz, 240Hz
+C. 180Hz, 360Hz, 540Hz
+D. 360Hz, 180Hz, 90Hz
+13. The terrestrial telescope has one extra lens more than the astronomical telescope. The extra lens is for:
+
+A. Improving the sharpness
+B. Creating an inverted image
+C. Magnification of the image
+D. Erection of the image
+14. The driving mirror of a car has a radius of curvature of 1m. A vehicle behind the car is 4m from the mirror. Find the image distance behind the mirror:
+
+A. 8/7
+B. 4/9
+C. 9/2
+D. 4/7
+15. If a ray travelling in air is incident on a transparent medium, the refractive index of the medium is given as:
+
+A. cos α / sin β
+B. sin α / sin β
+C. cos β / sin α
+D. sin β / sin α
+16. The pressure of a mass of gas changes from 300 Nm⁻² to 120 Nm⁻² while the temperature drops from 127°C to −73°C. The ratio of the final volume to the initial volume is:
+
+A. 2:5
+B. 5:4
+C. 5:2
+D. 4:5
+17. A plane sound wave of frequency 85.5Hz and velocity 342 ms⁻¹ is reflected from a vertical wall. At what distance from the wall does the wave have an antinode?
+
+A. 2m
+B. 4m
+C. 1m
+D. 3m
+18. A string is fastened tightly between two walls 24cm apart. The wavelength of the second overtone is:
+
+A. 24cm
+B. 16cm
+C. 12cm
+D. 8cm
+19. A gas with initial volume of 2 × 10⁻⁶m³ is allowed to expand to six times its initial volume at constant pressure of 2 × 10⁵ Nm⁻². The work done is:
+
+A. 2.0 J
+B. 4.0 J
+C. 12.0 J
+D. 1.2 J
+20. The thermometric substance of an absolute thermometer is:
+
+A. Alcohol
+B. Mercury
+C. Helium
+D. Platinum
+21. A cell of internal resistance r supplies current to a 6.0 Ohms resistor and its efficiency is 75%. Find the value of r:
+
+A. 4.5 Ohms
+B. 1.0 Ohms
+C. 8.0 Ohms
+D. 2.0 Ohms
+22. In a circuit diagram, the current I is:
+
+A. 3/8 A
+B. 9/11 A
+C. 11/9 A
+D. 8/3 A
+23. Two capacitors P and Q of capacitances 2μF and 4μF respectively are connected to a d.c. source. The ratio of energy stored in P to Q is:
+
+A. 4:1
+B. 2:1
+C. 1:4
+D. 1:2
+24. A resistance R is connected across the terminal of an electric cell of internal resistance 2 Ohms and the voltage was reduced to 3/5 of its nominal value. The value of R is:
+
+A. 3 Ohms
+B. 2 Ohms
+C. 1 Ohm
+D. 6 Ohms
+25. Three capacitors C₁, C₂ and C₃ of capacitances 2μF, 6μF and 3μF respectively are connected in a circuit. The potential differences across C₁, C₂ and C₃ respectively are:
+
+A. 4V, 6V and 2V
+B. 2V, 6V and 4V
+C. 6V, 4V and 2V
+D. 6V, 2V and 4V
+26. A student is at a height 4m above the ground during a thunderstorm. Given that the potential difference between the thundercloud and the ground is 10⁷V, the electric field created by the storm is:
+
+A. 2.0 × 10⁶ NC⁻¹
+B. 2.5 × 10⁶ NC⁻¹
+C. 1.0 × 10⁷ NC⁻¹
+D. 4.0 × 10⁷ NC⁻¹
+27. A working electric motor takes a current of 1.5A when the p.d. across it is 250V. If its efficiency is 80%, the power output is:
+
+A. 300.0 W
+B. 469.0 W
+C. 133.0 W
+D. 4.8 W
+28. The cost of running five 60W lamps and four 100W lamps for 20 hours if electrical energy costs ₦10.00 per kWh is:
+
+A. ₦280.00
+B. ₦160.00
+C. ₦120.00
+D. ₦140.00
+29. In a Daniel cell, the depolarizer, positive and negative electrodes are respectively:
+
+A. Copper sulphate, copper and zinc
+B. Manganese dioxide, carbon and zinc
+C. Sulphuric acid, lead oxide and lead
+D. Potassium hydroxide, nickel and iron
+30. A closed square box of side 0.5m is placed in a uniform electric field E. What is the flux for the box?
+
+A. 0.5 E
+B. 2.0 E
+C. 0.2 E
+D. 0.0 E
+31. A bread toaster uses a current of 4A when plugged in a 240 volts line. It takes one minute to toast slices of bread. What is the energy consumed by the toaster?
+
+A. 5.76 × 10⁴ J
+B. 1.60 × 10⁴ J
+C. 3.60 × 10³ J
+D. 1.60 × 10² J
+32. In a circuit diagram, the ammeter reads a current of 3A when R is 5 Ohms and 6A when R is 2 Ohms. Determine the value of x:
+
+A. 8 Ohms
+B. 2 Ohms
+C. 10 Ohms
+D. 4 Ohms
+33. When a piece of rectangular glass block is inserted between two parallel plate capacitors, at constant plate area and distance of separation, the capacitance of the capacitor will:
+
+A. Increase
+B. Decrease
+C. Decrease, then increase
+D. Remain constant
+34. The ratio of electrostatic force Fₑ to gravitational force Fɢ between two protons each of charge e and mass m, at a distance d is:
+
+A. e/(4πε₀Gm)
+B. e²/Gm²
+C. Gm²/(4πε₀e²)
+D. e²/(4πε₀Gm²)
+35. What is the angle of dip at the magnetic equator?
+
+A. 45°
+B. 0°
+C. 90°
+D. 180°
+36. A cell can supply currents of 0.4A and 0.2A through a 4.0 Ohms and 10.0 Ohms resistors respectively. The internal resistance of the cell is:
+
+A. 2.0 Ohms
+B. 1.0 Ohms
+C. 2.5 Ohms
+D. 1.5 Ohms
+37. Which of the following graphs correctly represents the variation of mass of a given material deposited with time for constant current in Faraday's law of electrolysis?
+
+A. Graph A
+B. Graph B
+C. Graph C
+D. Graph D
+38. From an a.c. circuit waveform diagram, determine the r.m.s. current:
+
+A. 31 A
+B. 48 A
+C. 60 A
+D. 80 A
+39. The particle emitted when ³⁹₁₉K decays to ³⁹₁₉K is:
+
+A. Gamma
+B. Beta
+C. Electron
+D. Alpha
+40. The current through a resistor in an a.c. circuit is given as 2 sin ωt. Determine the d.c. equivalent of the current:
+
+A. 1/√2 A
+B. 2√2 A
+C. 2 A
+D. √2 A
+41. Which combination of the following is true of the conduction of electricity through gases?
+
+I. Low pressure
+
+II. High pressure
+
+III. High potential difference
+
+IV. Low potential difference
+
+A. I and IV only
+
+B. I and III only
+
+C. II and IV only
+
+D. II and III only
+
+42. Which of the following metals will provide the greatest shield against ionizing radiation?
+
+A. Iron
+B. Manganese
+C. Aluminium
+D. Lead
+43. The primary coil of a transformer has N turns and is connected to a 120V a.c. power line. If the secondary coil has 1,000 turns and a terminal voltage of 1,200 volts, what is the value of N?
+
+A. 120
+B. 100
+C. 1,000
+D. 1,200
+44. The process of energy production in the sun is:
+
+A. Nuclear fission
+B. Nuclear fusion
+C. Electron collision
+D. Radioactive decay
+45. At resonance, the phase angle in an a.c. circuit is:
+
+A. 90°
+B. 60°
+C. 0°
+D. 180°
+46. The force on a current carrying conductor in a magnetic field is greatest when the:
+
+A. Conductor makes an angle of 60° with the field
+B. Force is independent of the angle between the field and the conductor
+C. Conductor is parallel with the field
+D. Conductor is at right angles with the field
+47. A transistor functions mainly as a:
+
+A. Switch and an amplifier
+B. Rectifier and an amplifier
+C. Charge storer and an amplifier
+D. Charge storer and switch
+48. Energy losses through eddy currents are reduced by using:
+
+A. Low resistance wires
+B. Insulated soft iron wires
+C. Few turns of wire
+D. High resistance wires
+49. A capacitor of 20 × 10⁻¹²F and an inductor are joined in series. The value of the inductance that will give the circuit a resonant frequency of 200 kHz is: (π² = 10)
+
+A. 1/16 H
+B. 1/8 H
+C. 1/64 H
+D. 1/32 H
+50. The magnetic force on a charged particle moving with velocity v is:
+
+A. Proportional to both the magnitude of the charge and the velocity
+B. Independent of the magnitude of the charge
+C. Proportional to the velocity v only
+D. Proportional to the magnitude of the charge only
+2001 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	D	11	D	21	D	31	A	41	B
+2	B	12	B	22	B	32	D	42	D
+3	D	13	D	23	D	33	A	43	B
+4	B	14	A	24	A	34	D	44	B
+5	D	15	D	25	D	35	B	45	C
+6	B	16	C	26	B	36	A	46	D
+7	A	17	C	27	A	37	C	47	A
+8	D	18	D	28	D	38	C	48	B
+9	A	19	D	29	A	39	A	49	C
+10	C	20	C	30	D	40	D	50	A
+2002 UTME PHYSICS
+1. Which of the following is the correct shape of the velocity-time graph of a spherical steel ball dropped into a viscous fluid in a tall cylinder?
+
+A. Graph A
+B. Graph B
+C. Graph C
+D. Graph D
+2. A particle in circular motion performs 30 oscillations in 6 seconds. Its angular velocity is:
+
+A. 6π rad s⁻¹
+B. 5π rad s⁻¹
+C. 10π rad s⁻¹
+D. 5 rad s⁻¹
+3. A copper cube weighs 0.25N in air, 0.17N when completely immersed in paraffin oil and 0.15N when completely immersed in water. The ratio of upthrust in oil to upthrust in water is:
+
+A. 13:10
+B. 7:10
+C. 3:5
+D. 4:5
+4. The hydrostatic blood pressure difference between the head and feet of a boy standing straight is 1.65 × 10⁴ Nm⁻². Find the height of the boy: (density of blood = 1.1 × 10³ kgm⁻³, g = 10 ms⁻²)
+
+A. 1.5m
+B. 2.0m
+C. 0.6m
+D. 0.5m
+5. If the total force acting on a particle is zero, the linear momentum will:
+
+A. Be constant
+B. Increase
+C. Increase then decrease
+D. Decrease
+6. The effect of a particle in a fluid attaining its terminal velocity is that the:
+
+A. Buoyancy force is more than the weight of the fluid displaced
+B. Buoyancy force is equal to the viscous retarding force
+C. Acceleration is maximum
+D. Weight is equal to the retarding force
+7. From a force-extension curve of a piece of wire, the energy stored when the wire is stretched from E to F is:
+
+A. 1.5 × 10⁻² J
+B. 7.5 × 10⁻³ J
+C. 7.5 × 10⁻¹ J
+D. 2.5 × 10⁻³ J
+8. If the distance between two suspended masses 10kg each is tripled, the gravitational force of attraction between them is reduced by:
+
+A. One ninth
+B. One quarter
+C. One third
+D. One half
+9. A wheel and axle is used to raise a load of 500N by the application of an effort of 250N. If the radii of the wheel and the axle are 0.4cm and 0.1cm respectively, the efficiency of the machine is:
+
+A. 50%
+B. 60%
+C. 20%
+D. 40%
+10. From a force-distance graph showing the force (F) acting on an object through a distance (x), the work done on this object is expressed as:
+
+A. F/x J
+B. Fx² J
+C. Fx/2 J
+D. Fx J
+11. A body weighing 80N stands in an elevator that is about to move. The force exerted by the floor on the body as the elevator moves upwards with an acceleration of 5 ms⁻² is: (g = 10 ms⁻²)
+
+A. 120 N
+B. 40 N
+C. 160 N
+D. 80 N
+12. Two forces each of 10N act on a body, one towards north and the other towards the east. The magnitude and the direction of the resultant force are:
+
+A. 20N, 45° W
+B. 10√2 N, 45° W
+C. 10√2 N, 45° E
+D. 20N, 45° E
+13. A ray of light which strikes a glass slab from air at normal incidence passes through the slab:
+
+A. Undeviated and displaced at a faster speed
+B. Undeviated and undisplaced at a lower speed
+C. Deviated and undisplaced at a lower speed
+D. Deviated and displaced at a lower speed
+14. Which of the following is a characteristic of stationary waves?
+
+A. The distance between two successive nodes is one wavelength
+B. They are formed by two identical waves travelling in opposite directions
+C. The antinode is a point of minimum displacement
+D. They can be transverse or longitudinal
+15. Which of the following eye defects can be corrected using a cylindrical lens?
+
+A. Presbyopia
+B. Chromatic aberration
+C. Myopia
+D. Astigmatism
+16. The property that is propagated in a travelling wave is:
+
+A. Amplitude
+B. Wavelength
+C. Frequency
+D. Energy
+17. A concave mirror of radius of curvature 40cm forms a real image twice as large as the object. The object distance is:
+
+A. 60cm
+B. 40cm
+C. 30cm
+D. 10cm
+18. If tension is maintained on a stretched string of length 0.6m, such that its fundamental frequency of 220Hz is excited, determine the velocity of the transverse wave in the string:
+
+A. 264 ms⁻¹
+B. 132 ms⁻¹
+C. 66 ms⁻¹
+D. 528 ms⁻¹
+19. The radiator of a motor car is cooled by:
+
+A. Radiation and conduction
+B. Radiation
+C. Conduction
+D. Convection
+20. A coin placed below a rectangular glass block of thickness 9cm and refractive index 1.5 is viewed vertically above the block. The apparent displacement of the coin is:
+
+A. 5cm
+B. 3cm
+C. 8cm
+D. 6cm
+21. Blowing air over a liquid aids evaporation by:
+
+A. Decreasing its vapour pressure
+B. Decreasing its density
+C. Increasing its surface area
+D. Increasing its temperature
+22. The pressure of 3 moles of an ideal gas at a temperature of 27°C having a volume of 10⁻³m³ is: (R = 8.3 J mol⁻¹ K⁻¹)
+
+A. 7.47 × 10⁵ Nm⁻²
+B. 2.49 × 10⁶ Nm⁻²
+C. 7.47 × 10⁶ Nm⁻²
+D. 2.49 × 10⁵ Nm⁻²
+23. To produce an enlarged and erect image with a concave mirror, the object must be positioned:
+
+A. Between the principal focus and the pole
+B. Between the principal focus and the centre of curvature
+C. Beyond the centre of curvature
+D. At the principal focus
+24. The colours seen in soap bubbles are due to:
+
+A. Refraction
+B. Diffraction
+C. Interference
+D. Dispersion
+25. The phenomenon that makes sound persist when its source has been removed is known as:
+
+A. Reverberation
+B. Acoustic vibration
+C. Rarefaction
+D. Echo
+26. Vibrations in a stretched spring cannot be polarized because they are:
+
+A. Longitudinal waves
+B. Mechanical waves
+C. Stationary waves
+D. Transverse waves
+27. Which of the following will affect the velocity of sound in air?
+
+I. Temperature
+
+II. Density of air molecules
+
+III. Pressure
+
+IV. Pitch
+
+A. I, II and IV only
+
+B. I and II only
+
+C. I, II, III and IV
+
+D. II and IV only
+
+28. Water is a poor thermometric liquid because it:
+
+A. Wets glass
+B. Has low vapour pressure
+C. Is opaque
+D. Is a poor conductor
+29. The time rate of loss of heat by a body is proportional to the:
+
+A. Temperature of its surroundings
+B. Difference in temperature between the body and its surroundings
+C. Temperature of the body
+D. Ratio of the temperature of the body to that of its surroundings
+30. An electric iron is rated 1000W, 230V. What is the resistance of its element?
+
+A. 57.6 Ohms
+B. 55.9 Ohms
+C. 51.9 Ohms
+D. 52.9 Ohms
+31. From an electric field diagram showing two point charges at X and Y, what types of charges are at X and Y?
+
+A. Both X and Y are positive
+B. X is positive and Y is negative
+C. X is negative and Y is positive
+D. Both X and Y are negative
+32. The eye controls the amount of light reaching the retina by adjusting the:
+
+A. Iris
+B. Optic nerve
+C. Cornea
+D. Retina
+33. An electric cell with nominal voltage E has a resistance of 3 Ohms connected across it. If the voltage falls to 0.6 Volts, the internal resistance of the cell is:
+
+A. 2 Ohms
+B. 4 Ohms
+C. 1 Ohm
+D. 3 Ohms
+34. When connected to a mains 250V, the fuse rating in the plug of an electric device of 1kW is:
+
+A. 5 A
+B. 4 A
+C. 3 A
+D. 2 A
+35. The electromagnetic wave that can produce a heating effect on the environment is:
+
+A. Gamma rays
+B. X-rays
+C. Ultraviolet rays
+D. Infrared rays
+36. The energy stored in a capacitor of capacitance 10μF carrying a charge of 100μC is:
+
+A. 5 × 10⁻⁴ J
+B. 4 × 10⁻³ J
+C. 4 × 10² J
+D. 5 × 10⁴ J
+37. From a circuit diagram, determine the value of the resistance X:
+
+A. 15 Ohms
+B. 12 Ohms
+C. 9 Ohms
+D. 6 Ohms
+38. Calculate the refractive index of the material for a glass prism with angles 50° and 30°:
+
+A. √3/2
+B. 4/3
+C. √2/2
+D. √2
+39. The particle that is responsible for nuclear fission in a nuclear reactor is:
+
+A. Electron
+B. Neutron
+C. Photon
+D. Proton
+40. At what frequency would a capacitor of 2.5μF used in a radio circuit have a reactance of 250 Ohms?
+
+A. 200 Hz
+B. π/800 Hz
+C. 2000 Hz
+D. 800 Hz
+41. The percentage of the original nuclei of a sample of a radioactive substance left after 5 half-lives is:
+
+A. 1%
+B. 3%
+C. 5%
+D. 8%
+42. A current of 0.5A flowing for 3h deposits 2g of a metal during electrolysis. The quantity of the same metal that would be deposited by a current of 1.5A flowing in 1h is:
+
+A. 18 g
+B. 10 g
+C. 6 g
+D. 2 g
+43. In the reaction ²³₁₁Na + X → ²⁰₉F + ⁴₂He, what particle is X?
+
+A. Neutron
+B. Alpha
+C. Gamma
+D. Beta
+44. A transistor is used in the amplification of signals because it:
+
+A. Allows doping
+B. Controls the flow of current
+C. Contains electron and hole carriers
+D. Consumes a lot of power
+45. Which of the following statements is true of the properties of a moving coil galvanometer?
+
+A. It has a small number of turns of coil
+B. There is a strong permanent magnet to give high magnetic flux
+C. The coil has a small area
+D. There are strong hair springs to give a large control couple
+46. Pure silicon can be converted to a p-type material by adding a controlled amount of:
+
+A. Pentavalent atoms
+B. Trivalent atoms
+C. Hexavalent atoms
+D. Tetravalent atoms
+47. From the generating station to each substation, power is transmitted at a very high voltage so as to reduce:
+
+A. Heating in the coils
+B. Magnetic flux leakage
+C. Hysteresis loss
+D. Eddy current loss
+48. Which of the following graphs shows the correct vector diagram for an a.c. circuit?
+
+A. Graph A
+B. Graph B
+C. Graph C
+D. Graph D
+49. The energy associated with the photon of a radio transmission at 3 × 10⁵Hz is:
+
+A. 2.00 × 10⁻²⁹ J
+B. 2.00 × 10⁻²⁸ J
+C. 1.30 × 10⁻²⁹ J
+D. 1.30 × 10⁻²⁸ J
+50. The carbon-granule microphone works on the principle of change in:
+
+A. Capacitance
+B. Voltage
+C. Inductance
+D. Resistance
+2002 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	B	11	C	21	A	31	B	41	B
+2	C	12	C	22	C	32	A	42	D
+3	D	13	B	23	A	33	A	43	A
+4	A	14	B	24	C	34	B	44	B
+5	A	15	D	25	A	35	D	45	B
+6	D	16	D	26	A	36	A	46	B
+7	B	17	C	27	B	37	D	47	A
+8	A	18	A	28	C	38	D	48	C
+9	A	19	D	29	B	39	B	49	C
+10	D	20	B	30	D	40	D	50	D
+2003 UTME PHYSICS
+1. A figure shows two velocities v₁ and v₂. Which of the following diagrams correctly represents the vector difference w = v₁ − v₂?
+
+A. Diagram A
+B. Diagram B
+C. Diagram C
+D. Diagram D
+2. If an object just begins to slide on a surface inclined at 30° to the horizontal, the coefficient of friction is:
+
+A. 1/√3
+B. 1/3
+C. √3
+D. √3/3
+3. A satellite is in a parking orbit if its period is:
+
+A. More than the period of the earth
+B. Equal to the period of the earth
+C. The square of the period of the earth
+D. Less than the period of the earth
+4. What does not drop through an open umbrella of silk material unless the inside of the umbrella is touched?
+
+A. Osmotic pressure
+B. Capillarity
+C. Surface tension
+D. Viscosity
+5. A bead travelling on a straight wire is brought to rest at 0.2m by friction. If the mass of the bead is 0.01kg and the coefficient of friction between the bead and the wire is 0.1, determine the work done by the friction: (g = 10 ms⁻²)
+
+A. 2 × 10⁻³ J
+B. 2 × 10² J
+C. 2 × 10⁻⁴ J
+D. 2 × 10¹ J
+6. The stylus of a phonograph record exerts a force of 7.7 × 10⁻²N on a groove of radius 10⁻⁵m. Compute the pressure exerted by the stylus on the groove:
+
+A. 2.42 × 10⁹ Nm⁻²
+B. 4.90 × 10⁸ Nm⁻²
+C. 2.45 × 10⁸ Nm⁻²
+D. 3.45 × 10⁸ Nm⁻²
+7. A piece of stone attached to one end of a string is whirled round in a horizontal circle and the string suddenly cuts. The stone will fly off in a direction:
+
+A. Tangential to the circular path
+B. Perpendicular to the circular path
+C. Towards the centre of the circle
+D. Parallel to the circular path
+8. The length of a piece of glass block was measured with a vernier caliper. The length of the glass block is:
+
+A. 1.65cm
+B. 1.64cm
+C. 1.66cm
+D. 1.63cm
+9. A test tube of radius 1.0cm is loaded to 8.8g. If it is placed upright in water, find the depth to which it would sink: (g = 10 ms⁻², density of water = 1000 kgm⁻³)
+
+A. 25.2cm
+B. 2.8cm
+C. 28.0cm
+D. 5.2cm
+10. A 90cm uniform lever has a load of 30N suspended at 15cm from one of its ends. If the fulcrum is at the centre of gravity, the force that must be applied at its other end to keep it in horizontal equilibrium is:
+
+A. 20 N
+B. 30 N
+C. 60 N
+D. 15 N
+11. On top of a spiral spring of force constant 500 Nm⁻¹ is placed a mass of 5 × 10⁻³kg. If the spring is compressed downwards by a length of 0.02m and then released, calculate the height to which the mass is projected:
+
+A. 2 m
+B. 8 m
+C. 1 m
+D. 4 m
+12. A hose of cross-sectional area 0.5m² is used to discharge water from a water tank at a velocity of 60 ms⁻¹ in 20s into a container. If the container is filled completely, the volume of the container is:
+
+A. 600 m³
+B. 6000 m³
+C. 240 m³
+D. 2400 m³
+13. A force of 100N is used to kick a football of mass 0.8kg. Find the velocity with which the ball moves if it takes 0.8s to be kicked:
+
+A. 100 ms⁻¹
+B. 32 ms⁻¹
+C. 50 ms⁻¹
+D. 64 ms⁻¹
+14. The phenomenon whereby the water droplets in the atmosphere combine with dust particles in the air to reduce visibility is:
+
+A. Fog
+B. Hail
+C. Mist
+D. Cloud
+15. Given that Young's modulus for aluminium is 7.0 × 10¹⁰ Nm⁻² and density is 2.7 × 10³ kgm⁻³. Find the speed of sound produced if a solid bar is struck at one end with a hammer:
+
+A. 3.6 × 10³ ms⁻¹
+B. 5.1 × 10³ ms⁻¹
+C. 2.8 × 10³ ms⁻¹
+D. 4.2 × 10³ ms⁻¹
+16. Thermal equilibrium between two objects exists when:
+
+A. The heat capacities of both objects are the same
+B. One object loses heat continuously to the other
+C. The temperatures of both objects are equal
+D. The quantity of heat in both objects is the same
+17. If the distance from a point source of sound is doubled, by what factor does the intensity decrease?
+
+A. 2.00
+B. 0.25
+C. 4.00
+D. 0.50
+18. If an object is placed between two parallel plane mirrors with their reflecting surfaces facing each other, how many images of the object will be formed?
+
+A. Four
+B. Two
+C. Eight
+D. Infinite
+19. A 2000W electric heater is used to heat a metal object of mass 5kg initially at 10°C. If a temperature rise of 30°C is obtained after 10 minutes, the heat capacity of the material is:
+
+A. 1.2 × 10⁴ J°C⁻¹
+B. 6.0 × 10⁴ J°C⁻¹
+C. 8.0 × 10³ J°C⁻¹
+D. 4.0 × 10⁴ J°C⁻¹
+20. By what factor will the size of an object placed 10cm from a convex lens be increased if the image is seen on a screen placed 25cm from the lens?
+
+A. 2.5
+B. 1.5
+C. 0.4
+D. 15.0
+21. On a fairly cool rainy day when the temperature is 20°C, the length of a steel railroad track is 20m. What will be its length on a hot dry day when the temperature is 40°C?
+
+A. 20.009 m
+B. 20.002 m
+C. 20.013 m
+D. 20.004 m
+22. If 1.2 × 10⁶J of heat energy is given off in 1 second from a vessel maintained at a temperature gradient of 30 km⁻¹, the surface area of the vessel is: (Thermal conductivity of the vessel = 400 Wm⁻¹K⁻¹)
+
+A. 1.0 × 10³ m²
+B. 1.0 × 10² m²
+C. 9.0 × 10⁴ m²
+D. 9.0 × 10² m²
+23. From a saturation vapour pressure table, if the vapour pressure in a town at 20°C is 10mmHg, what is the relative humidity?
+
+A. 57.0%
+B. 17.5%
+C. 10.0%
+D. 170.0%
+24. At what position will an object be placed in front of a concave mirror in order to obtain an image at infinity?
+
+A. At centre of curvature
+B. Between the principal focus and the centre of curvature
+C. At the pole of the mirror
+D. At the principal focus
+25. An open pipe closed at one end produces its first fundamental note. If the velocity of sound in air is v and l is the length of the pipe, the frequency of the note is:
+
+A. v/2l
+B. 2v/l
+C. v/5l
+D. v/4l
+26. A tuning fork of frequency 340Hz is vibrating just above a cylindrical tube of height 1.2m. If water is slowly poured into the tube, at what maximum height will resonance occur? (Speed of sound in air = 340 ms⁻¹)
+
+A. 0.45 m
+B. 0.95 m
+C. 0.60 m
+D. 0.50 m
+27. A wire of 5 ohms resistance is drawn out so that its new length is two times the original length. If the resistivity of the wire remains the same and the cross-sectional area is halved, the new resistance is:
+
+A. 20 Ohms
+B. 5 Ohms
+C. 40 Ohms
+D. 10 Ohms
+28. A ray incident on a glass prism undergoes minimum deviation when the:
+
+A. Refraction angle equals 90°
+B. Incident angle is equal to the angle of refraction
+C. Incident angle is equal to the angle of emergence
+D. Incident angle equals 90°
+29. In a circuit diagram with resistors, if each resistor can dissipate a maximum of 18W without becoming excessively heated, what is the maximum power the circuit can dissipate?
+
+A. 9 W
+B. 27 W
+C. 5 W
+D. 18 W
+30. Which combination of the following makes iron preferable to steel in the making of electromagnets?
+
+I. It retains its magnetism much longer than steel
+
+II. It is more easily magnetized than steel
+
+III. It is more easily demagnetized than steel
+
+IV. It produces a stronger magnet than steel
+
+A. II, III and IV only
+
+B. I, III and IV only
+
+C. I and II only
+
+D. II and III only
+
+31. Which of the following pairs of light rays shows the widest separation in the spectrum of white light?
+
+A. Green and yellow
+B. Indigo and violet
+C. Orange and red
+D. Blue and red
+32. In a circuit diagram, what would happen to the current I if another resistor R₂ is connected in parallel to R₁?
+
+A. It will decrease if R₂ is greater than R₁
+B. It will increase because the equivalent resistance will increase
+C. It will decrease if R₂ is less than R₁
+D. It will increase because the effective resistance will decrease
+33. A ray of light is incident on an equilateral triangular glass prism of refractive index 3/2. Calculate the angle through which the ray is minimally deviated in the prism:
+
+A. 37.2°
+B. 48.6°
+C. 30.0°
+D. 42.0°
+34. The most suitable cell used for short interval switches in electric bells is a:
+
+A. Nickel iron accumulator
+B. Lead-acid accumulator
+C. Daniel cell
+D. Leclanche cell
+35. An electron of charge 1.6 × 10⁻¹⁹C is accelerated between two metal plates. If the kinetic energy of the electron is 4.8 × 10⁻¹⁷J, the potential difference between the plates is:
+
+A. 300 V
+B. 30 V
+C. 400 V
+D. 40 V
+36. A magnetic field is said to exist at a point if a force is:
+
+A. Deflected at the point
+B. Strengthened at the point
+C. Exerted on a moving charge at the point
+D. Exerted on a stationary charge at the point
+37. The operation of an optical fibre is based on the principle of:
+
+A. Polarization of light
+B. Refraction of light
+C. Interference of light
+D. Dispersion of light
+38. A positively charged rod X is brought near an uncharged metal sphere Y and is then touched by a finger with X still in place. When the finger is removed, the result is that Y has:
+
+A. A negative charge and a positive potential
+B. No charge and zero potential
+C. A negative charge and a negative potential
+D. A positive charge and a zero potential
+39. In a semiconductor junction diode, as the depletion or barrier layer is forward-biased, the layer:
+
+A. Narrows
+B. Remains constant
+C. Widens then narrows
+D. Widens
+40. When a nucleus is formed by bringing protons and neutrons together, the actual mass of the formed nucleus is less than the sum of the masses of the constituent protons and neutrons. The energy equivalent of this mass difference is the:
+
+A. Stability
+B. Lost energy
+C. Work function
+D. Binding energy
+41. An electron makes a transition from a certain energy level Eₖ to the ground state E₀. If the frequency of emission is 8.0 × 10¹⁴Hz, the energy emitted is:
+
+A. 5.28 × 10¹⁹ J
+B. 8.25 × 10¹⁹ J
+C. 5.28 × 10⁻¹⁹ J
+D. 8.25 × 10⁻¹⁹ J
+42. In a fission process, the decrease in mass is 0.01%. How much energy could be obtained from the fission of 1.0g of the materials? (c = 3.0 × 10⁸ ms⁻¹)
+
+A. 9.0 × 10¹⁰ J
+B. 6.3 × 10¹¹ J
+C. 9.0 × 10¹¹ J
+D. 9.0 × 10⁹ J
+43. A circuit has an area of 0.4m² and consists of 50 loops of wire. If the loops are twisted and allowed to rotate at a constant angular velocity of 10 rad s⁻¹ in a uniform magnetic field of 0.4T, the amplitude of the induced voltage is:
+
+A. 80 V
+B. 20 V
+C. 8 V
+D. 16 V
+44. When an alternating current given by I = 10 sin(120πt) passes through a 12 ohms resistor, the power dissipated in the resistor is:
+
+A. 120 W
+B. 20 W
+C. 600 W
+D. 1200 W
+45. The major difference between a pure semiconductor and a pure metal is that:
+
+A. The resistance of a metal increases with temperature, while for semiconductors it is the reverse
+B. Metals are harder than semiconductors
+C. Metals have forbidden gaps while semiconductors have not
+D. While the resistance of metals decreases with temperature, the reverse is the case for semiconductors
+46. If the uncertainty in the measurement of the position of a particle is 5 × 10⁻¹⁰m, the uncertainty in the momentum of the particle is: (h = 6.6 × 10⁻³⁴ Js)
+
+A. 3.30 × 10⁻⁴⁴ Ns
+B. 3.30 × 10⁻²⁴ Ns
+C. 1.32 × 10⁻⁴⁴ Ns
+D. 1.32 × 10⁻²⁴ Ns
+47. In the calibration of an ammeter using Faraday's laws of electrolysis, the ammeter reading is kept constant at 1.20A. If 0.990g of copper is deposited in 40 minutes, the correction to be applied to the ammeter is: (c.c.e. of copper = 3.3 × 10⁻⁴ gC⁻¹)
+
+A. 0.05 A
+B. 0.06 A
+C. 0.03 A
+D. 0.04 A
+48. The maximum kinetic energy of the photoelectrons emitted from a metal surface is 0.34eV. If the work function of the metal surface is 1.83eV, find the stopping potential:
+
+A. 1.09 V
+B. 2.17 V
+C. 0.34 V
+D. 1.49 V
+49. The force on a charge moving with velocity v in a magnetic field B is half of the maximum force when the angle between v and B is:
+
+A. 0°
+B. 90°
+C. 45°
+D. 30°
+50. The count rate of a radioactive material is 800 count/min. If the half-life of the material is 4 days, what would the count rate be 16 days later?
+
+A. 50 count/min
+B. 25 count/min
+C. 200 count/min
+D. 100 count/min
+2003 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	B	11	D	21	D	31	D	41	C
+2	A	12	A	22	B	32	D	42	C
+3	B	13	A	23	A	33	C	43	A
+4	C	14	A	24	D	34	D	44	C
+5	C	15	B	25	D	35	A	45	A
+6	C	16	C	26	D	36	C	46	D
+7	A	17	B	27	A	37	B	47	D
+8	C	18	D	28	C	38	C	48	C
+9	B	19	D	29	D	39	A	49	D
+10	D	20	A	30	D	40	D	50	A
+2004 UTME PHYSICS
+1. The refractive index of the medium M in a refraction diagram is:
+
+A. 2/√3
+B. 1/√3
+C. 2√3
+D. √3
+2. What types of mirrors are capable of producing parallel beams of light such as those arising from the headlamps of a car?
+
+A. Cylindrical mirrors
+B. Parabolic mirrors
+C. Spherical mirrors
+D. Plane mirrors
+3. A person can focus an object only when it lies within 200cm from him. Which spectacles should be used to increase his maximum distance of distinct vision to infinity?
+
+A. Concave lens
+B. Plane glasses
+C. Binoculars
+D. Convex lens
+4. In which of the following material media would sound travel fastest?
+
+A. Water
+B. Oil
+C. Metal
+D. Gas
+5. Calculate the angle of minimum deviation for a ray which is refracted through an equiangular prism of refractive index 1.4:
+
+A. 29°
+B. 60°
+C. 99°
+D. 90°
+6. What happens to the rays in a parallel beam of light?
+
+A. They diverge as they travel
+B. They meet at infinity
+C. They intersect
+D. They converge as they travel
+7. If u is the object distance and v the image distance, which of the following expressions gives the linear magnification produced by a convex lens of focal length f?
+
+A. u/v + f/f
+B. u/f − f/f
+C. v/f − 1
+D. v/f + 1
+8. A ray of light makes an angle of 35° with a plane mirror. What is the angle of reflection?
+
+A. 55°
+B. 35°
+C. 70°
+D. 65°
+9. The pitch of a sound note depends on:
+
+A. Timbre
+B. Harmonics
+C. Quality
+D. Frequency
+10. If the angle between two vectors P and Q is 0°, the vectors are said to:
+
+A. Be perpendicular
+B. Be parallel
+C. Intersect at angle 60°
+D. Intersect at angle 45°
+11. A machine whose efficiency is 60% has a velocity ratio of 5. If a force of 500N is applied to lift a load P, what is the magnitude of P?
+
+A. 750 N
+B. 4166 N
+C. 50 N
+D. 1500 N
+12. A body of mass 4kg is acted on by a constant force of 12N for 3 seconds. The kinetic energy gained by the body at the end of the time is:
+
+A. 162 J
+B. 144 J
+C. 72 J
+D. 81 J
+13. As the pressure of a fluid increases, its viscosity:
+
+A. Decreases
+B. Remains constant
+C. Increases then decreases
+D. Increases
+14. Which of the following is based on Newton's third law of motion?
+
+I. Jet-propelled aircraft
+
+II. Rocket propulsion
+
+III. The recoil of a gun
+
+IV. A person walking
+
+A. I, II, III and IV
+
+B. I and III only
+
+C. I and II only
+
+D. I, II and III only
+
+15. In a hydraulic press, a force of 40N is applied on the effort piston of area 0.4m². If the force exerted on the load piston is 400N, the area of the large piston is:
+
+A. 8 m²
+B. 4 m²
+C. 2 m²
+D. 1 m²
+16. A 100kg box is pushed along a road with a force of 500N. If the box moves with a uniform velocity, the coefficient of friction between the box and the road is: (g = 10 ms⁻²)
+
+A. 0.5
+B. 0.4
+C. 10
+D. 0.8
+17. The earth is four times the size of the moon and the acceleration due to gravity on the earth is 80 times that on the moon. The ratio of the mass of the moon to that of the earth is:
+
+A. 1:320
+B. 1:1280
+C. 1:80
+D. 1:4
+18. Forces 4N, 6N, 10N and 8N act at a point O in indicated directions. The net horizontal force is:
+
+A. 7√3 N
+B. 17 N
+C. √3 N
+D. 13 N
+19. A radioisotope has a decay constant of 10⁻⁷ s⁻¹. The average life of the radioisotope is:
+
+A. 6.93 × 10⁸ s
+B. 1.00 × 10⁻⁷ s
+C. 1.00 × 10⁷ s
+D. 6.93 × 10⁷ s
+20. A moving-coil galvanometer has a full-scale deflection of 3A equivalent to 30° deflection. The sensitivity of the instrument is:
+
+A. 10.0
+B. 33.0
+C. 90.0
+D. 0.1
+21. The binding energy of helium ⁴₂He is: (atomic mass of proton = 1.00783U, atomic mass of neutron = 1.00867U)
+
+A. 2.017 U
+B. 0.033 U
+C. 4.033 U
+D. 0.330 U
+22. In a tuned radio receiver R, L, C series circuit for resonance, the inductive and capacitive reactance Xₗ and Xc respectively are related as:
+
+A. Xₗ = 1/Xc
+B. Xₗ = 1/(2Xc)
+C. Xₗ = Xc
+D. Xₗ = 2Xc
+23. The particle and wave nature of matter are demonstrated in the equation:
+
+A. λ = h/P
+B. λ = c/f
+C. λ = 2d sin θ
+D. λ = hc/E
+24. For semiconductors to have negative temperature coefficient of resistance implies that:
+
+A. They have electrons and holes at high temperatures
+B. Their resistance is constantly changing with temperature
+C. Their resistance increases with temperature
+D. Their resistance decreases with temperature
+25. Fluorescent tubes produce light by the:
+
+A. Refraction of light by gas molecules
+B. Excitation of gas molecules
+C. Conduction of solar energy
+D. Thermal agitation of electrons in the tube
+26. In a reverse biased junction diode, current flows in by:
+
+A. Electrons alone
+B. Majority carriers
+C. Minority carriers
+D. Positive holes alone
+27. The energy stored in an inductor of inductance 5mH when a current of 6A flows through it is:
+
+A. 1.8 × 10⁻² J
+B. 9.0 × 10⁻³ J
+C. 1.4 × 10⁻² J
+D. 9.0 × 10⁻² J
+28. X-rays can be used in the study of crystal structures because they:
+
+A. Have an extremely short wavelength
+B. Have a very long-reaching wavelength
+C. Are very fast
+D. Are invisible
+29. An a.c. circuit of e.m.f. 12V has a resistor of resistance 8 Ohms connected in series to an inductor of inductive reactance 16 Ohms and a capacitor of capacitive reactance 10 Ohms. The current flow in the circuit is:
+
+A. 1.4 A
+B. 14.0 A
+C. 1.2 A
+D. 12.0 A
+30. A generator-manufacturing company was contracted to produce an a.c. dynamo but inadvertently produced a d.c. dynamo. To correct this error, the:
+
+A. Commutator should be replaced with slip rings
+B. Commutator should be replaced with slit rings
+C. Armature coil should be made of aluminium
+D. Armature coil should be made of silver
+31. Transverse waves can be distinguished from longitudinal waves using the characteristic of:
+
+A. Diffraction
+B. Polarization
+C. Reflection
+D. Refraction
+32. When left in a freezer, a bottle full of water cracks on freezing into ice because of the:
+
+A. Decrease in the volume of water
+B. Contraction of the bottle
+C. Expansion of the bottle
+D. Increase in the volume of water
+33. The change in volume when 450kg of ice is completely melted is: (density of ice = 900 kgm⁻³, density of water = 1000 kgm⁻³)
+
+A. 0.05 m³
+B. 0.45 m³
+C. 4.50 m³
+D. 0.50 m³
+34. If a force of 50N stretches a wire from 20m to 20.01m, what is the amount of force required to stretch the same material from 20m to 20.05m?
+
+A. 100 N
+B. 50 N
+C. 250 N
+D. 200 N
+35. Tea pots are often silver-coated to prevent heat loss by:
+
+A. Convection and conduction
+B. Radiation only
+C. Conduction only
+D. Convection only
+36. The phase difference between two waves P and Q shown in a wave diagram is:
+
+A. π/2
+B. 2π
+C. π/4
+D. π
+37. Metal rods of length 20cm each are laid end to end to form a bridge at 25°C. What gap will be provided between consecutive rails for the bridge to withstand 75°C? (Linear expansivity of the material = 2.0 × 10⁻⁵ K⁻¹)
+
+A. 0.22 m
+B. 0.25 m
+C. 0.02 m
+D. 0.20 m
+38. A 50W electric heater is used to heat a metal block of mass 5kg. If in 10 minutes a temperature rise of 12°C is achieved, the specific heat capacity of the metal is:
+
+A. 500 J kg⁻¹ K⁻¹
+B. 130 J kg⁻¹ K⁻¹
+C. 390 J kg⁻¹ K⁻¹
+D. 400 J kg⁻¹ K⁻¹
+39. Which of the following are used for characterizing waves?
+
+I. Wavelength
+
+II. Medium of propagation
+
+III. Wave velocity
+
+IV. Frequency
+
+V. Energy
+
+A. I, II and V
+
+B. II, IV and V
+
+C. I and IV
+
+D. I, III and IV
+
+40. The instrument used for securing a large number of similar charges by induction is called:
+
+A. Capacitor
+B. Electrophorus
+C. Electroscope
+D. Proof-plane
+41. A steady current of 2A flows in a coil of e.m.f. 12V for 0.4s. A back e.m.f. of 3V was induced during this period. The stored energy in the loop that can be utilized is:
+
+A. 7.2 J
+B. 12.0 J
+C. 2.4 J
+D. 9.6 J
+42. If 16mA of current flows through a conductor in one second, the number of electrons transported per second is: (1 electronic charge = 1.6 × 10⁻¹⁹C)
+
+A. 1.00 × 10²⁰
+B. 1.00 × 10¹⁷
+C. 2.54 × 10⁻¹⁷
+D. 2.56 × 10⁻¹⁸
+43. The difference between x-rays and gamma rays is that:
+
+A. X-rays arise from energy changes in the electronic structure of atoms while gamma rays come from the nucleus
+B. X-rays are electromagnetic radiations while gamma rays are negatively charged radiations
+C. X-rays have higher frequencies than gamma rays
+D. X-rays are more penetrating than gamma rays
+44. In a circuit with 6 Ohms and 3 Ohms resistors, the ratio of electric power dissipated in the 6 Ohms and 3 Ohms resistors respectively is:
+
+A. 2:3
+B. 1:2
+C. 1:3
+D. 2:1
+45. To protect a material from the influence of an external magnetic field, the material should be kept in a:
+
+A. Square steel ring
+B. Loop of copper wire
+C. Triangular zinc ring
+D. Soft iron ring
+46. Which of the following is an electrolyte?
+
+A. Grape juice
+B. Sugar solution
+C. Alcohol
+D. Paraffin
+47. Electrical appliances in homes are normally earthed so that:
+
+A. Both the a.c. and d.c. sources can be used
+B. A person touching the appliances is safe from electric shock
+C. The appliances are maintained at a higher p.d. than the earth
+D. The appliances are maintained at a lower p.d. than the earth
+48. A cell whose internal resistance is 0.5 Ohms delivers a current of 4A to an external resistor. The lost voltage of the cell is:
+
+A. 1.250 V
+B. 8.000 V
+C. 0.125 V
+D. 2.000 V
+49. Given three capacitors 0.3μF, 0.5μF and 0.2μF, the joint capacitance when arranged to give minimum capacitance is:
+
+A. 0.3 μF
+B. 1.0 μF
+C. 0.1 μF
+D. 0.5 μF
+50. From a circuit diagram, the ratio of electric power dissipated is:
+
+A. 2:3
+B. 1:2
+C. 1:3
+D. 2:1
+2004 ANSWERS
+Q	A	Q	A	Q	A	Q	A	Q	A
+1	A	11	D	21	B	31	B	41	A
+2	B	12	D	22	C	32	D	42	B
+3	A	13	D	23	A	33	A	43	A
+4	C	14	A	24	D	34	C	44	B
+5	A	15	B	25	B	35	B	45	D
+6	B	16	A	26	C	36	C	46	A
+7	C	17	A	27	D	37	C	47	B
+8	A	18	C	28	A	38	D	48	D
+9	D	19	C	29	C	39	D	49	C
+10	B	20	A	30	A	40	B	50	B
