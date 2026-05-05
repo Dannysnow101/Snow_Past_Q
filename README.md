@@ -1,202 +1,269 @@
-# Brain Boost Deck (Offline Past Questions Practice App)
+# 📚 Snow Past Q
 
-Brain Boost Deck is a premium dark-mode Past Questions practice app built with **Vite + React + TypeScript**.  
-It supports **offline practice**, **local caching**, and a **script-based question bank builder** that converts your TXT (and optional English OCR text) into a single `questionBank.json`.
+![Version](https://img.shields.io/badge/version-0.0.1-blue) ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react) ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite) ![Netlify](https://img.shields.io/badge/Deployed-Netlify-00C7B7?logo=netlify) ![Status](https://img.shields.io/badge/status-Active-brightgreen)
 
----
+> A UTME/JAMB past question practice app for Nigerian students — with session tracking, answer explanations, and optional AI-powered hints.
 
-## Features
-
-- Offline-first Past Questions practice (no login, no backend)
-- Practice setup:
-  - Subject selection (or Random)
-  - Year selection (or Random)
-  - Number of questions (max **50**) with repeats if a paper has fewer unique questions
-- Session player:
-  - A–D options
-  - Correct/Wrong highlighting **only when answer keys exist**
-  - Mark for review
-  - Jump-to question palette
-  - Explanation panel
-- Persistence:
-  - Practice session saved in `localStorage` as `pq-session`
-- Question bank caching:
-  - Cached in `localStorage` (keys used by app):
-    - `pq-question-bank-cache`
-    - `pq-question-bank-cache-meta`
-- Clear Cache button:
-  - Clears cached question bank + session so updates reflect immediately
+Snow Past Q lets students practice past exam questions from UTME/JAMB across six core subjects. Pick a subject, choose a year, set the number of questions, and start a timed practice session. Answers, progress, and session state are saved locally so you can resume at any time. An optional AI explanation feature (powered by a local Ollama model via a Netlify function) can suggest the correct answer with a confidence score and a plain-text explanation.
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-- Vite + React + TypeScript
-- Tailwind CSS (premium dark theme)
-- lucide-react icons
-- @tanstack/react-query (loading + caching patterns)
-- Local storage persistence
-
----
-
-## Project Structure (Key Files)
-brain-boost-deck/
-scripts/
-build-question-bank-from-txt.mjs
-public/
-questionBank.json # Generated output used by the app
-src/
-input/ # Your raw sources (TXT, optional OCR)
-data/
-questionBank.ts # seed fallback + types
-questionBankService.ts # loads /questionBank.json + cache + seed fallback
-hooks/
-usePracticeSession.ts # session logic + localStorage persistence
-components/section/
-Practice.tsx # setup + session player controller (includes Clear Cache)
-QuestionCard.tsx # question UI + explanation
-QuestionPalette.tsx # jump-to palette
-
-text
-
+- 📖 **Multi-Subject Question Bank** — Covers Mathematics, Physics, Chemistry, English, Economics, and Literature-in-English
+- 🎯 **Flexible Session Setup** — Filter by subject and year (or pick Random), set up to 50 questions per session
+- 🗂️ **Question Palette** — Visual grid overview of all questions; jump to any question instantly
+- 🔖 **Mark for Review** — Flag questions to revisit before ending a session
+- 📊 **Live Score Tracking** — Real-time accuracy, correct/wrong counts, and answered count in the header
+- 💾 **Session Persistence** — Resumable sessions via localStorage; progress survives page refresh
+- 🤖 **AI Explanation (optional)** — Local Ollama LLM suggests the correct answer with confidence score and brief explanation
+- 🔧 **Custom Question Bank** — Build your own question bank from `.txt` source files using the included scripts
 
 ---
 
-## Input Format Supported
+## 🛠️ Tech Stack
 
-The builder supports “UTME style” blocks per year per subject.
-
-### Headers Supported (examples)
-
-- **Mathematics**
-  - `2004 UTME MATHEMATICS`
-  - `UTME 2004 MATHEMATICS`
-
-- **Economics**
-  - `2018 UTME ECONOMICS`
-  - `UTME 2018 ECONOMICS`
-
-- **Physics**
-  - `2003 UTME PHYSICS`
-  - `UTME 2003 PHYSICS`
-
-- **Chemistry**
-  - `2003 UTME CHEMISTRY`
-  - `UTME 2003 CHEMISTRY`
-
-- **Literature in English**
-  - `2010 UTME LITERATURE-IN-ENGLISH`
-  - `UTME 2010 LITERATURE-IN-ENGLISH`
-
-### Questions Format (example)
-Question text...
-A. Option A
-B. Option B
-C. Option C
-D. Option D
-
-text
-
-
-### Answers Format (example)
-2004 ANSWERS
-Q A Q A
-1 C 2 D
-3 B 4 A
-...
-
-text
-
-
-The builder extracts these answer keys and assigns `correctOptionId`.
-
-> If a year has no answer keys, the question is tagged as **Answer key missing**.
+| Layer          | Technology                          | Purpose                                      |
+|----------------|-------------------------------------|----------------------------------------------|
+| Framework      | React 18 + Vite 5                   | SPA with fast HMR development                |
+| Language       | TypeScript 5                        | Type-safe components and data models         |
+| Styling        | Tailwind CSS v3                     | Utility-first styling                        |
+| UI Components  | shadcn/ui (Radix UI)                | Accessible, composable UI primitives         |
+| State / Data   | TanStack Query v5                   | Question bank fetching and caching           |
+| Routing        | React Router v6                     | Client-side navigation                       |
+| AI (optional)  | Ollama (local LLM)                  | Answer explanation via Netlify function      |
+| Deployment     | Netlify + Netlify Functions         | Static hosting + serverless AI endpoint      |
+| Testing        | Vitest + Testing Library            | Unit and component tests                     |
 
 ---
 
-## How to Build / Update the Question Bank
+## 📸 Screenshots
 
-### 1) Put your sources in `src/input/`
+> Add screenshots to a `/screenshots` folder and update these paths.
 
-Recommended filenames:
-src/input/mathematics.txt
-src/input/economics.txt
-src/input/physics.txt
-src/input/chemistry.txt
-src/input/literature.txt
+```
+screenshots/
+├── setup-screen.png
+├── question-card.png
+└── results-screen.png
+```
 
-text
+---
 
+## 🚀 Getting Started
 
-Optional (if English is ready/clean):
-src/input/english-ocr.txt
+### Prerequisites
 
-text
+- **Node.js** v18 or higher
+- **npm** v9 or higher
+- **Netlify CLI** (only needed to run the AI explanation feature locally)
 
-
-### 2) Run the build script
-
-From the project root:
+### Installation
 
 ```bash
-node scripts/build-question-bank-from-txt.mjs
-This generates:
+# 1. Clone the repository
+git clone https://github.com/your-username/snow-past-q.git
+cd snow-past-q
 
-questionBank.json (project root)
-public/questionBank.json (used by the app)
-3) Reload inside the app
-Open the app and click:
-
-Clear Cached Question Bank
-
-This ensures the latest generated public/questionBank.json is used immediately.
-
-Development
-Install dependencies:
-
-Bash
-
+# 2. Install dependencies
 npm install
-Start dev server:
 
-Bash
-
+# 3. Start the development server
 npm run dev
-Open:
+```
 
-http://localhost:8080
-Caching Notes
-The app caches the question bank for offline use:
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-pq-question-bank-cache
-pq-question-bank-cache-meta
-If you update the question bank and the UI still shows old data, use:
+### Running with AI features locally
 
-Clear Cached Question Bank (recommended)
-or manually clear localStorage in DevTools.
+The AI explanation feature uses a Netlify serverless function. To run it locally:
 
-Publishing (Netlify / Static Hosting)
-This is a static React app. The generated question bank is served from:
+```bash
+# Install Netlify CLI
+npm install -g netlify-cli
 
-/questionBank.json (from public/questionBank.json)
-When you run npm run build, Vite copies everything in public/ into dist/, so hosting platforms like Netlify will serve the generated bank automatically.
+# Set your environment variables in .env
+cp .env.example .env
+# Edit .env to point to your local Ollama instance
 
-Typical Netlify settings:
+# Start the dev server via Netlify CLI (enables functions)
+netlify dev
+```
 
-Build command: npm run build
-Publish directory: dist
-Roadmap Ideas
-Timer / exam mode
-Results page + review wrong answers
-Topic search & filters
-Progress analytics (accuracy by subject/year/topic)
-Better year picker UI (scrollable year cards)
-License / Content Notice
-This app is for educational practice. Ensure you have the right to distribute any past questions and answer keys you include.
+---
 
-text
+## 🔐 Environment Variables
 
+Create a `.env` file in the project root for the AI explanation feature:
 
-If you want, I can also add:
-- a “How to add a new subject” section,
-- and a “Common build errors” section (missing headers, missing answers, etc.).
+| Variable          | Required | Purpose                                      | Default                     |
+|-------------------|----------|----------------------------------------------|-----------------------------|
+| `OLLAMA_BASE_URL` | ⚠️ Optional | URL of your running Ollama instance        | `http://127.0.0.1:11434`   |
+| `OLLAMA_MODEL`    | ⚠️ Optional | Ollama model to use for explanations       | `llama3.1:8b`              |
+
+> The app works fully without these — the AI explanation feature is opt-in. Questions that have an official answer key are graded directly.
+
+---
+
+## 📜 Scripts
+
+| Command                        | Description                                             |
+|--------------------------------|---------------------------------------------------------|
+| `npm run dev`                  | Start Vite dev server on port 5173                      |
+| `npm run build`                | Production build to `/dist`                             |
+| `npm run preview`              | Preview the production build locally                    |
+| `npm run lint`                 | Run ESLint                                              |
+| `npm run test`                 | Run unit tests once (Vitest)                            |
+| `npm run test:watch`           | Run tests in watch mode                                 |
+| `npm run build:question-bank`  | Regenerate `questionBank.json` from TXT source files    |
+
+---
+
+## 📁 Project Structure
+
+```
+snow-past-q/
+│
+├── netlify/
+│   └── functions/
+│       └── ai-explain.ts         → Serverless function: calls Ollama for AI explanations
+│
+├── public/
+│   └── questionBank.json         → Generated question bank served at runtime
+│
+├── scripts/
+│   ├── build-question-bank-from-txt.mjs  → Parses TXT files → questionBank.json
+│   └── build-question-bank-from-pdf.mjs  → Parses PDF files → questionBank.json
+│
+├── src/
+│   ├── components/
+│   │   ├── menu/
+│   │   │   ├── Header.tsx        → Top bar: subject/year label, stats, session controls
+│   │   │   └── SideBar.tsx       → Left nav: Practice, Question Bank, Settings
+│   │   ├── section/
+│   │   │   ├── Practice.tsx      → Session setup form + active session shell
+│   │   │   ├── QuestionCard.tsx  → Renders the current question + options + explanation
+│   │   │   └── QuestionPalette.tsx → Grid overview of all questions in the session
+│   │   ├── NavLink.tsx           → Sidebar navigation link component
+│   │   └── ui/                   → Full shadcn/ui component library
+│   │
+│   ├── data/
+│   │   ├── questionBank.ts       → Seed question bank (small fallback)
+│   │   ├── questionBankService.ts → Fetch logic: public JSON → cache → seed fallback
+│   │   └── aiExplainCache.ts     → localStorage cache for AI explanation results
+│   │
+│   ├── hooks/
+│   │   ├── usePracticeSession.ts → Core session logic: start, answer, navigate, score
+│   │   ├── useAiExplain.ts       → Calls the Netlify AI function and caches results
+│   │   └── use-mobile.tsx        → Responsive breakpoint hook
+│   │
+│   ├── pages/
+│   │   ├── Index.tsx             → Main page layout (sidebar + active section)
+│   │   └── NotFound.tsx          → 404 page
+│   │
+│   ├── input/                    → Raw TXT/PDF source files per subject
+│   │   ├── mathematics.txt
+│   │   ├── physics.txt
+│   │   ├── chemistry.txt
+│   │   ├── economics.txt
+│   │   ├── literature.txt
+│   │   └── english.pdf
+│   │
+│   ├── App.tsx                   → App root: router, query client, toast providers
+│   └── main.tsx                  → React entry point
+│
+├── netlify.toml                  → Netlify build + functions configuration
+├── vite.config.ts                → Vite build configuration
+├── tailwind.config.ts            → Tailwind CSS configuration
+└── vitest.config.ts              → Vitest test configuration
+```
+
+---
+
+## 📖 How to Update the Question Bank
+
+The question bank is generated from plain `.txt` files in `src/input/`. To add or update questions:
+
+1. Edit or add a `.txt` file in `src/input/` following the existing format
+2. Run the build script:
+   ```bash
+   npm run build:question-bank
+   ```
+3. This overwrites both `questionBank.json` (root) and `public/questionBank.json`
+4. In the running app, click **Clear Cached Question Bank** to force a reload of the latest bank
+
+---
+
+## ☁️ Deployment
+
+This project is configured for **Netlify** out of the box.
+
+### Deploy via Netlify CLI
+
+```bash
+# Build the project
+npm run build
+
+# Deploy to Netlify
+netlify deploy --prod --dir=dist
+```
+
+### Deploy via GitHub
+
+1. Push your repo to GitHub
+2. Connect the repo in the Netlify dashboard
+3. Set build command to `npm run build` and publish directory to `dist`
+4. Add `OLLAMA_BASE_URL` and `OLLAMA_MODEL` to Netlify's environment variables if using the AI feature
+
+---
+
+## 🎓 Supported Subjects
+
+| Subject                  | Source Format |
+|--------------------------|---------------|
+| Mathematics              | TXT           |
+| Physics                  | TXT           |
+| Chemistry                | TXT           |
+| Economics                | TXT           |
+| Literature-in-English    | TXT           |
+| Use of English           | PDF / TXT     |
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Practice sessions with subject + year filtering
+- [x] Session persistence (localStorage)
+- [x] Question palette with review marking
+- [x] Live score and accuracy tracking
+- [x] AI explanation via Ollama (optional)
+- [ ] Question Bank browser page
+- [ ] Settings page (timer, theme)
+- [ ] Performance analytics dashboard
+- [ ] Export session results as PDF
+
+---
+
+## 🧪 Testing
+
+```bash
+# Run all tests
+npm run test
+
+# Run in watch mode
+npm run test:watch
+```
+
+Tests are in `src/test/` and use **Vitest** with **Testing Library**.
+
+---
+
+## 📄 License
+
+Private — all rights reserved.
+
+---
+
+## 📬 Contact
+
+**Sowale Daniel** · [GitHub](https://github.com/your-username)
